@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מתכונים</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥐</text></svg>">
+<style>
+  :root {
+    --bg: #faf7f2; --card: #fff; --ink: #2b2622; --muted: #7a6f66; --line: #e8e1d8;
+    --accent: #c2562d; --accent-soft: #f6e4da; --chip: #f1ece5;
+    --ok: #3f7d4e; --warn: #a8741a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1a18; --card: #26231f; --ink: #eee7df; --muted: #a59a8f; --line: #3a352f;
+      --accent: #e07a50; --accent-soft: #3d2a20; --chip: #322e29;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  }
+  header {
+    position: sticky; top: 0; z-index: 5; background: var(--bg);
+    border-bottom: 1px solid var(--line); padding: 14px 16px 10px;
+  }
+  .wrap { max-width: 1200px; margin: 0 auto; }
+  h1 { margin: 0 0 10px; font-size: 1.5rem; }
+  h1 small { color: var(--muted); font-weight: normal; font-size: .9rem; margin-inline-start: 8px; }
+  #q {
+    width: 100%; padding: 11px 14px; font-size: 1rem; border-radius: 12px;
+    border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  }
+  #q:focus { outline: 2px solid var(--accent); outline-offset: 0; }
+  .filters { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+  .row { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+  .row::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: none; border: 1px solid transparent; background: var(--chip); color: var(--ink);
+    border-radius: 999px; padding: 4px 12px; font-size: .88rem; cursor: pointer; white-space: nowrap;
+  }
+  .chip[aria-pressed="true"] { background: var(--accent); color: #fff; }
+  .chip .n { opacity: .6; font-size: .8em; margin-inline-start: 4px; }
+  main { padding: 16px; }
+  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden;
+    cursor: pointer; display: flex; flex-direction: column; text-align: start; padding: 0;
+    color: inherit; font: inherit; transition: transform .1s, box-shadow .1s;
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+  .thumb { aspect-ratio: 4/3; width: 100%; object-fit: cover; background: var(--chip); display: block; }
+  .ph { aspect-ratio: 4/3; display: grid; place-items: center; font-size: 3rem; background: var(--chip); }
+  .body { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .title { font-weight: 600; line-height: 1.3; }
+  .summary { color: var(--muted); font-size: .88rem; }
+  .meta { color: var(--muted); font-size: .78rem; margin-top: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; }
+  .tag { font-size: .74rem; padding: 1px 8px; border-radius: 999px; background: var(--chip); }
+  .tag.k { background: var(--accent-soft); color: var(--accent); }
+  .badge { font-size: .74rem; color: var(--warn); }
+  .empty { text-align: center; color: var(--muted); padding: 40px; }
+  dialog {
+    border: none; border-radius: 16px; padding: 0; width: min(720px, 94vw); max-height: 90vh;
+    background: var(--card); color: var(--ink);
+  }
+  dialog::backdrop { background: rgba(0,0,0,.45); }
+  .d-img { width: 100%; max-height: 300px; object-fit: cover; display: block; }
+  .d-body { padding: 18px 22px 22px; }
+  .d-body h2 { margin: 0 0 6px; }
+  .d-body h3 { margin: 18px 0 6px; font-size: 1.05rem; }
+  .d-body ul, .d-body ol { padding-inline-start: 22px; margin: 0; }
+  .d-body li { margin: 3px 0; }
+  .auto { unicode-bidi: plaintext; }
+  .note { background: var(--accent-soft); border-radius: 10px; padding: 8px 12px; margin-top: 10px; }
+  .actions { display: flex; gap: 8px; margin-top: 18px; }
+  .btn {
+    border: 1px solid var(--line); background: var(--chip); color: var(--ink); border-radius: 10px;
+    padding: 8px 14px; text-decoration: none; cursor: pointer; font: inherit;
+  }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .close { position: absolute; top: 10px; inset-inline-start: 10px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>מתכונים <small id="count"></small></h1>
+    <input id="q" type="search" placeholder="חיפוש: שם, מצרך, הערה… (למשל: בננה שוקולד)" autocomplete="off">
+    <div class="filters">
+      <div class="row" id="f-category"></div>
+      <div class="row" id="f-diet"></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden>לא נמצאו מתכונים</div>
+</main>
+<dialog id="dlg"></dialog>
+
+<script>
+const CATEGORY = {
+  dessert: "קינוחים", cookies: "עוגיות", cake: "עוגות", bread_pastry: "לחמים ומאפים",
+  breakfast: "ארוחת בוקר", main: "עיקריות", side: "תוספות", salad: "סלטים", soup: "מרקים",
+  snack: "חטיפים", drink: "משקאות", sauce_spread: "רטבים וממרחים", other: "אחר",
+};
+const KOSHER = { parve: "פרווה", dairy: "חלבי", meat: "בשרי" };
+const TAG = {
+  vegan: "טבעוני", vegetarian: "צמחוני", gluten_free: "ללא גלוטן", sugar_free: "ללא סוכר",
+  high_protein: "עשיר בחלבון", no_bake: "ללא אפייה", quick: "מהיר", kid_friendly: "לילדים",
+  healthy: "בריא",
+};
+const EMOJI = {
+  dessert: "🍮", cookies: "🍪", cake: "🍰", bread_pastry: "🥐", breakfast: "🥞", main: "🍲",
+  side: "🍚", salad: "🥗", soup: "🥣", snack: "🥜", drink: "🥤", sauce_spread: "🫙", other: "🍽️",
+};
+
+const state = { q: "", category: null, diet: new Set() };
+let recipes = [];
+
+const norm = s => (s || "").toLowerCase().replace(/[֑-ׇ"'׳״]/g, "");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function dietKeys(r) {
+  const keys = [...r.tags];
+  if (KOSHER[r.kosher]) keys.unshift(r.kosher);
+  return keys;
+}
+const dietLabel = k => KOSHER[k] || TAG[k] || k;
+
+function matches(r, skip) {
+  if (skip !== "category" && state.category && r.category !== state.category) return false;
+  if (skip !== "diet") for (const d of state.diet) if (!dietKeys(r).includes(d)) return false;
+  if (state.q) {
+    const words = norm(state.q).split(/\s+/).filter(Boolean);
+    if (!words.every(w => r._text.includes(w))) return false;
+  }
+  return true;
+}
+
+function chip(label, n, pressed, onclick) {
+  const b = document.createElement("button");
+  b.className = "chip";
+  b.setAttribute("aria-pressed", pressed);
+  b.innerHTML = `${esc(label)}<span class="n">${n}</span>`;
+  b.onclick = onclick;
+  return b;
+}
+
+function renderFilters() {
+  const catEl = document.getElementById("f-category");
+  const catPool = recipes.filter(r => matches(r, "category"));
+  catEl.replaceChildren(chip("הכל", catPool.length, !state.category, () => { state.category = null; render(); }));
+  for (const [key, label] of Object.entries(CATEGORY)) {
+    const n = catPool.filter(r => r.category === key).length;
+    if (!n && state.category !== key) continue;
+    catEl.append(chip(`${EMOJI[key]} ${label}`, n, state.category === key, () => {
+      state.category = state.category === key ? null : key; render();
+    }));
+  }
+  const dietEl = document.getElementById("f-diet");
+  const pool = recipes.filter(r => matches(r));
+  dietEl.replaceChildren();
+  for (const key of [...Object.keys(KOSHER), ...Object.keys(TAG)]) {
+    const on = state.diet.has(key);
+    const n = pool.filter(r => dietKeys(r).includes(key)).length;
+    if (!n && !on) continue;
+    dietEl.append(chip(dietLabel(key), n, on, () => {
+      on ? state.diet.delete(key) : state.diet.add(key); render();
+    }));
+  }
+}
+
+function media(r, cls) {
+  if (r.image) {
+    return `<img class="${cls}" src="${esc(r.image)}" alt="" loading="lazy" referrerpolicy="no-referrer"
+      onerror="this.outerHTML='<div class=&quot;ph&quot;>${EMOJI[r.category] || "🍽️"}</div>'">`;
+  }
+  return `<div class="ph">${EMOJI[r.category] || "🍽️"}</div>`;
+}
+
+function card(r) {
+  const tags = dietKeys(r).map(k => `<span class="tag ${KOSHER[k] ? "k" : ""}">${esc(dietLabel(k))}</span>`).join("");
+  const badge = !r.extracted ? `<span class="badge">קישור בלבד</span>`
+    : !r.complete ? `<span class="badge">מתכון חלקי</span>` : "";
+  const b = document.createElement("button");
+  b.className = "card";
+  b.innerHTML = `${media(r, "thumb")}
+    <div class="body">
+      <div class="title auto">${esc(r.title)}</div>
+      ${r.summary ? `<div class="summary">${esc(r.summary)}</div>` : ""}
+      <div class="tags">${tags}</div>
+      <div class="meta"><span>${esc(r.site || "")}</span><span>${r.date.split("-").reverse().join("/")}</span>${badge}</div>
+    </div>`;
+  b.onclick = () => openRecipe(r);
+  return b;
+}
+
+function openRecipe(r) {
+  const dlg = document.getElementById("dlg");
+  const list = (items, tag) => `<${tag}>${items.map(i => `<li class="auto">${esc(i)}</li>`).join("")}</${tag}>`;
+  const facts = [r.total_time && `⏱ ${r.total_time} דק׳`, r.yields && `🍽 ${r.yields}`].filter(Boolean).join(" · ");
+  dlg.innerHTML = `
+    <button class="btn close" onclick="this.closest('dialog').close()" aria-label="סגירה">✕</button>
+    ${r.image ? `<img class="d-img" src="${esc(r.image)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+    <div class="d-body">
+      <h2 class="auto">${esc(r.title)}</h2>
+      ${r.summary ? `<div class="summary">${esc(r.summary)}</div>` : ""}
+      <div class="tags" style="margin-top:8px">
+        <span class="tag">${EMOJI[r.category] || ""} ${esc(CATEGORY[r.category] || "")}</span>
+        ${dietKeys(r).map(k => `<span class="tag ${KOSHER[k] ? "k" : ""}">${esc(dietLabel(k))}</span>`).join("")}
+      </div>
+      ${facts ? `<div class="meta" style="margin-top:8px">${facts}</div>` : ""}
+      ${r.notes.map(n => `<div class="note auto">📝 ${esc(n)}</div>`).join("")}
+      ${r.ingredients.length ? `<h3>מצרכים</h3>${list(r.ingredients, "ul")}` : ""}
+      ${r.steps.length ? `<h3>אופן ההכנה</h3>${list(r.steps, "ol")}` : ""}
+      ${!r.extracted ? `<p class="summary">לא הצלחנו לחלץ את המתכון מהקישור. אפשר לפתוח את המקור.</p>`
+        : !r.complete ? `<p class="summary">ייתכן שחסרים פרטים (כמויות או שלבים). כדאי לבדוק במקור.</p>` : ""}
+      <div class="actions">
+        ${r.url ? `<a class="btn primary" href="${esc(r.url)}" target="_blank" rel="noopener">למקור ↗</a>` : ""}
+      </div>
+    </div>`;
+  dlg.showModal();
+}
+
+function render() {
+  renderFilters();
+  const list = recipes.filter(r => matches(r));
+  document.getElementById("grid").replaceChildren(...list.map(card));
+  document.getElementById("empty").hidden = list.length > 0;
+  document.getElementById("count").textContent = `${list.length} מתוך ${recipes.length}`;
+}
+
+document.getElementById("q").addEventListener("input", e => { state.q = e.target.value; render(); });
+document.getElementById("dlg").addEventListener("click", e => { if (e.target.id === "dlg") e.target.close(); });
+
+fetch("recipes.json").then(r => r.json()).then(data => {
+  recipes = data.map(r => ({
+    ...r,
+    _text: norm([r.title, r.summary, r.site, ...r.notes, ...r.key_ingredients, ...r.ingredients,
+      CATEGORY[r.category], ...dietKeys(r).map(dietLabel)].join(" ")),
+  }));
+  render();
+});
+</script>
+</body>
+</html>
