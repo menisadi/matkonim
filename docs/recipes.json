@@ -774,50 +774,109 @@
   "id": "dce3c8993c",
   "date": "2025-09-10",
   "url": "https://www.twopeasandtheirpod.com/apple-breakfast-cookies/",
-  "site": null,
+  "site": "twopeasandtheirpod.com",
   "kind": "web",
-  "image": null,
+  "image": "https://www.twopeasandtheirpod.com/wp-content/uploads/2025/09/Apple-Breakfast-Cookies-7.jpg",
   "notes": [],
   "title": "Apple Breakfast Cookies",
-  "summary": "עוגיות ארוחת בוקר עם תפוחים, מתכון מאתר Two Peas & Their Pod.",
-  "category": "breakfast",
-  "kosher": "unknown",
-  "tags": [],
+  "summary": "עוגיות שיבולת שועל רכות עם תפוח מגורד, תבלינים ומייפל במקום סוכר, לארוחת בוקר או נשנוש בריא.",
+  "category": "cookies",
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "sugar_free",
+   "healthy",
+   "quick"
+  ],
   "key_ingredients": [
    "תפוח",
-   "שיבולת שועל"
+   "חמאת שקדים",
+   "שיבולת שועל",
+   "מייפל",
+   "קמח שיבולת שועל"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "1/4 cup creamy almond butter",
+   "1/4 cup unsweetened applesauce",
+   "1/4 cup pure maple syrup",
+   "1 large egg",
+   "2 teaspoons vanilla extract",
+   "1 cup oat flour*",
+   "1/2 teaspoons baking soda",
+   "1/2 teaspoon kosher salt",
+   "1 teaspoon ground cinnamon",
+   "1/4 teaspoon ground cloves",
+   "1/4 teaspoon ground nutmeg",
+   "1 cup old fashioned oats",
+   "1 cup grated apple, (I use Honeycrisp or Granny smith)",
+   "1/3 cup toasted chopped walnuts*",
+   "1/4 cup raisins"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees F. Line a large baking sheet with parchment paper. Set aside.",
+   "In a large bowl, combine the almond butter, applesauce, maple syrup, egg, and vanilla extract. Whisk until smooth.",
+   "Add the oat flour, baking soda, salt, cinnamon, cloves, and nutmeg. Stir until just combined. Stir in the oats, grated apple, walnuts, and raisins.",
+   "Scoop the dough onto prepared baking sheet, about 2 tablespoons per cookie.",
+   "Bake the cookies for 10 to 12 minutes or until they’re set, but still soft.",
+   "Remove the cookies from the oven and cool on the baking sheet for 5 minutes and then transfer to a cooling rack to cool completely."
+  ],
+  "total_time": 25,
+  "yields": "16 cookies",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "c623398852",
   "date": "2025-08-30",
   "url": "https://www.theroastedroot.net/chocolate-peanut-butter-protein-bars/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2025/08/peanut-butter-protein-bars-4.jpg",
   "notes": [],
-  "title": "Chocolate Peanut Butter Protein Bars",
-  "summary": "חטיפי חלבון בטעם שוקולד וחמאת בוטנים, מתכון מאתר The Roasted Root.",
+  "title": "Peanut Butter Protein Bars",
+  "summary": "חטיפי חמאת בוטנים עתירי חלבון עם תמרים, שיבולת שועל ומעטפת שוקולד, ללא אפייה.",
   "category": "snack",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "שוקולד",
-   "חמאת בוטנים",
-   "חלבון"
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian",
+   "high_protein",
+   "quick",
+   "no_bake"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "key_ingredients": [
+   "תמרים",
+   "חמאת בוטנים",
+   "שיבולת שועל",
+   "אבקת חלבון",
+   "שוקולד צ'יפס"
+  ],
+  "ingredients": [
+   "2 cups medjool dates (pitted)",
+   "1 cup quick oats (or finely ground almond flour)",
+   "1 cup protein powder (or more almond flour*)",
+   "½ cup unsweetened peanut butter",
+   "4 Tbsp hemp seeds",
+   "2 tsp pure vanilla extract*",
+   "1 tsp ground cinnamon",
+   "½ tsp sea salt",
+   "¼ cup water*",
+   "1 ⅓ cup chocolate chips",
+   "2 Tbsp unsalted butter or coconut oil"
+  ],
+  "steps": [
+   "Transfer the oats to a food processor and blend them to chop them finer.",
+   "Add the remaining ingredients for the peanut butter layer to the food processor. Process until a thick dough forms.",
+   "Press the peanut butter mixture into a parchment-lined 8-inch square pan, creating an even layer.",
+   "Microwave the chocolate chips and butter in a microwave-safe bowl for 20-second intervals, stirring well in between each interval, until melted (about 60-80 seconds total).",
+   "Spread the melted chocolate mixture over the peanut butter layer evenly.",
+   "Refrigerate for at least 30 minutes, or until the chocolate has set up.",
+   "Pull on the parchment paper to release the whole batch from the dish and transfer to a cutting board. Use a sharp knife to cut the protein bars into individual portions. Enjoy!",
+   "Store protein bars in a zip lock bag or an airtight container in the refrigerator for up to 10 days."
+  ],
+  "total_time": 15,
+  "yields": "12 bars",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "c323a73720",
@@ -961,22 +1020,49 @@
   "id": "6c7e7b4d7f",
   "date": "2025-06-15",
   "url": "https://www.theroastedroot.net/almond-flour-lemon-bars/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2025/06/almond-flour-lemon-bars.jpg",
   "notes": [],
-  "title": "Almond Flour Lemon Bars",
-  "summary": "ברים לימוניים עם קמח שקדים, מתכון מאתר The Roasted Root.",
+  "title": "Almond Flour Lemon Bars Recipe",
+  "summary": "חטיפי לימון עם בסיס מקמח שקדים וקרם לימון רך, ללא גלוטן.",
   "category": "dessert",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "kosher": "dairy",
+  "tags": [
+   "gluten_free",
+   "vegetarian"
+  ],
+  "key_ingredients": [
+   "קמח שקדים",
+   "לימון",
+   "ביצים",
+   "חמאה",
+   "סוכר"
+  ],
+  "ingredients": [
+   "2 ½ cups finely ground almond flour",
+   "½ cup (1 stick) unsalted butter (melted*)",
+   "3 Tbsp granulated sugar (**)",
+   "¼ tsp sea salt",
+   "5 large eggs",
+   "1 cup fresh lemon juice",
+   "1 Tbsp lemon zest (2-3 lemons, zested)",
+   "½ cup granulated sugar",
+   "½ cup almond flour"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line a 9” x 9” baking pan with parchment paper.",
+   "Mix the crust ingredients together in a large mixing bowl until a thick dough forms.",
+   "Transfer the dough to the parchment-lined pan. Use your hands to press the dough into an even layer. Poke dough several times with a fork. This allows the crust to bake evenly. Bake the crust on the center rack of the preheated oven for 12 to 15 minutes, or until golden-brown.",
+   "Make the lemon bar filling while the crust is baking. Whisk together the eggs, lemon juice and lemon zest in a mixing bowl until well combined.",
+   "Stir in the granulated sugar and the almond flour until combined.",
+   "Pour the lemon filling mixture over the pre-baked crust. Bake lemon bars for 15-18 minutes, or until the filling has set up but is still soft.",
+   "Allow the bars to cool completely on the countertop. Cover the pan with plastic wrap and refrigerate for 2 hours, until completely chilled. Pull up on the parchment paper and transfer the lemon bars to a cutting board. Use a sharp knife to slice into bars, and enjoy!"
+  ],
+  "total_time": 47,
+  "yields": "12 bars",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "a922e9bc1a",
@@ -1103,22 +1189,55 @@
   "id": "3726797779",
   "date": "2025-04-27",
   "url": "https://www.theroastedroot.net/blueberry-oatmeal-cottage-cheese-bread/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2025/04/blueberry-cottage-cheese-bread-9.jpg",
   "notes": [],
   "title": "Blueberry Oatmeal Cottage Cheese Bread",
-  "summary": "לחם שיבולת שועל עם אוכמניות וגבינת קוטג׳, מתכון מאתר The Roasted Root.",
+  "summary": "לחם שיבולת שועל עם קוטג' ואוכמניות טריות, מומתק במייפל ומתאים לפרוסה חמה עם חמאה.",
   "category": "bread_pastry",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian",
+   "sugar_free"
+  ],
+  "key_ingredients": [
+   "שיבולת שועל",
+   "קוטג'",
+   "אוכמניות",
+   "מייפל",
+   "ביצים"
+  ],
+  "ingredients": [
+   "2 cups quick oats (or rolled oats)",
+   "2 tsp baking powder",
+   "1/4 tsp baking soda",
+   "3/4 tsp sea salt",
+   "1.5 tsp ground cinnamon (optional)",
+   "1 cup cottage cheese",
+   "2 large eggs",
+   "⅓ cup pure maple syrup",
+   "1 tsp pure vanilla extract",
+   "2 tsp fresh lemon zest",
+   "1.5 cups fresh blueberries"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line a 9” x 5” loaf pan with parchment paper.",
+   "Transfer the oats to a high speed blender or a food processor and blend on low speed for 1 minute, or until a flour forms.",
+   "Add the baking powder, baking soda, sea salt, and ground cinnamon to the blender with the oat flour and blend for another few seconds, until all of the dry ingredients are combined.",
+   "From here, you can either add the rest of the ingredients (excluding the blueberries) to the blender, or you can use a mixing bowl. I go with the mixing bowl.",
+   "For my mixing bowl folks, do the following. Whisk together the cottage cheese, eggs, pure maple syrup, and vanilla extract in a large bowl until the wet ingredients are well combined. Add the flour mixture to the mixing bowl with the wet ingredients and stir well until a thick batter forms.",
+   "Transfer the fresh blueberries and lemon zest to the bowl and mix well until the blueberries are evenly distributed throughout the dough.",
+   "Pour cottage cheese bread batter into the prepared loaf pan and spread it into an even layer.",
+   "Cover the bread pan with aluminum foil and bake for 40 minutes on the center rack of the preheated oven. Remove the foil and continue baking another 20-25 minutes, or until the bread is golden brown around the edges and feels firm to the touch.",
+   "Insert a digital thermometer into the center of the loaf to check its internal temperature. If it is 190 degrees Fahrenheit or higher, it is baked through.",
+   "Allow the bread to cool to room temperature before slicing and serving.",
+   "I recommend enjoying a thick slice warmed up with butter on top. A drizzle of honey or some jam is amazing too!"
+  ],
+  "total_time": 75,
+  "yields": "1 loaf",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "d70396890b",
@@ -1242,22 +1361,56 @@
   "id": "8ca4372d4c",
   "date": "2025-03-27",
   "url": "https://thenaturalnurturer.com/oatmeal-green-smoothie-muffins/",
-  "site": null,
+  "site": "thenaturalnurturer.com",
   "kind": "web",
-  "image": null,
+  "image": "https://thenaturalnurturer.com/wp-content/uploads/2023/06/Oatmealgreensmoothiemuffins-17-scaled.jpg",
   "notes": [],
   "title": "Oatmeal Green Smoothie Muffins",
-  "summary": "מאפינס שיבולת שועל עם תוספת של שייק ירוק, מאתר The Natural Nurturer.",
-  "category": "bread_pastry",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "summary": "מאפינס שיבולת שועל עם בננה ותרד, מתוקים באופן טבעי ומתאימים לארוחת בוקר.",
+  "category": "breakfast",
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "sugar_free",
+   "healthy",
+   "quick",
+   "kid_friendly"
+  ],
+  "key_ingredients": [
+   "שיבולת שועל",
+   "בננה",
+   "תרד",
+   "ביצים",
+   "דבש או מייפל"
+  ],
+  "ingredients": [
+   "2 cups rolled oats, uncooked (Gluten Free option, use gluten free oats)",
+   "1 teaspoon baking soda",
+   "¼ teaspoon kosher salt",
+   "1 teaspoon cinnamon",
+   "2 large eggs",
+   "¼ cup milk of choice (I used unsweetened almond milk, but you can use whatever your family prefers )",
+   "¼ cup avocado oil (or melted coconut oil)",
+   "1½ teaspoon apple cider vinegar",
+   "2 medium very ripe bananas ( Can sub with 1 cup unsweetened applesauce)",
+   "⅓ cup honey or maple syrup",
+   "½ Tablespoon pure vanilla extract",
+   "2 handfuls baby spinach"
+  ],
+  "steps": [
+   "Preheat oven to 350℉ and line a 12-hole muffin tin with liners.",
+   "In your blender, combine uncooked oats, baking soda, salt, and cinnamon. Blend on high-speed until the oats break down into a fine flour. Pour oat flour mixture into a medium mixing bowl and set aside.",
+   "In your now empty blender, add milk, eggs, oil, vinegar, mashed banana, honey/maple syrup, vanilla, and spinach in that order.It is important to put into the blender in that order so the blender blades can easily move to puree the spinach. Blend on high-speed until the spinach is liquified and there are no leafy pieces remaining. NOTE: If you have a high-speed blender prefer to blend everything together all at once, you absolutely can. Just combine everything (starting with the wet ingredients first) in your blender and puree until you have a smooth batter and no leaves of spinach remaining.",
+   "Pour contents of the blender into the bowl with the oat flour. Stir until combined, being sure not to over mix (this can lead to dense, flat muffins).",
+   "Portion batter out between the 12 muffin tin liners.",
+   "Bake for 17-20 minutes or until a toothpick inserted into the middle of a muffin comes out clean. If you have a kitchen thermometer, cook until the muffins have an internal temperature of 200℉.This will ensure they are cooked through, but not overcooked.",
+   "Cool in a pan for 10 minutes before transferring the muffins to a cooling rack.",
+   "Enjoy warm or allow to cool completely before storing in the fridge for up to 5 days or in a freezer for up to a month."
+  ],
+  "total_time": 23,
+  "yields": "12 muffins",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "7611679bc1",
@@ -1307,22 +1460,54 @@
   "id": "394a30dfe9",
   "date": "2025-03-27",
   "url": "https://thenaturalnurturer.com/moist-beetroot-chocolate-muffins/",
-  "site": null,
+  "site": "thenaturalnurturer.com",
   "kind": "web",
-  "image": null,
+  "image": "https://thenaturalnurturer.com/wp-content/uploads/2022/12/Double-Chocolate-Beet-Muffins-21-The-Natural-Nurturer-120522-scaled.jpg",
   "notes": [],
   "title": "Moist Beetroot Chocolate Muffins",
-  "summary": "מאפינס שוקולד לחים עם סלק, מאתר The Natural Nurturer.",
+  "summary": "מאפינס שוקולד לחים עם סלק מעוך, יוגורט יווני ומייפל, מתאימים לארוחת בוקר או לקינוח בריא.",
   "category": "bread_pastry",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian",
+   "healthy",
+   "quick",
+   "kid_friendly"
+  ],
+  "key_ingredients": [
+   "סלק",
+   "יוגורט יווני",
+   "קמח מלא",
+   "מייפל",
+   "שוקולד צ'יפס"
+  ],
+  "ingredients": [
+   "2 large eggs",
+   "4 ounces beets (cooked and peeled. About ½ cup pureed)",
+   "¼ cup avocado oil or melted coconut oil",
+   "½ cup maple syrup",
+   "2 teaspoons vanilla extract",
+   "½ cup plain Greek yogurt",
+   "1¼ cups white whole wheat flour",
+   "¼ cup unsweetened cocoa powder",
+   "½ teaspoon baking soda",
+   "1 teaspoon baking powder",
+   "½ teaspoon salt",
+   "¼ cup chocolate chips (plus extra for topping)"
+  ],
+  "steps": [
+   "Preheat your oven to 375℉ and line a 12-hole muffin tin. Set aside.",
+   "In your blender, combine cooked and peeled beets, eggs, oil, maple syrup, yogurt, and vanilla. Blend until beets are totally pureed. Set aside.",
+   "In a large bowl, mix together flour, cocoa powder, baking soda, baking powder, and salt until combined.",
+   "Pour contents of blender into the bowl with dry ingredients. Stir together with a spoon or spatula until just combined, being careful not to over mix. Over mixing can lead to dense muffins, so mixing until just combined is important for achieving fluffy muffins. Fold in chocolate chips.",
+   "Divide batter evenly between the prepared muffin tin compartments and top with additional chocolate chips, if desired.",
+   "Bake in preheated oven for 18 minutes or until a toothpick inserted into the middle comes out clean. TIP: If you have a kitchen thermometer, bake until your muffins are 200℉ in the center. This will ensure they are cooked through but aren't over baked, which can result in a dry muffin.",
+   "Let cool 10 minutes before transferring the muffins to a wire cooling rack and/or enjoying. Allow leftovers to cool completely before storing in an air-tight container in your fridge for 4-5 days or in your freezer for up to a month."
+  ],
+  "total_time": 28,
+  "yields": "12 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "237d5cadad",
@@ -1419,24 +1604,49 @@
   "id": "6a46bfebf1",
   "date": "2025-03-17",
   "url": "https://www.theroastedroot.net/healthy-breakfast-cookies/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2025/03/breakfast-cookies-7.jpg",
   "notes": [],
-  "title": "Healthy Breakfast Cookies",
-  "summary": "עוגיות בריאות לארוחת בוקר מהאתר The Roasted Root.",
+  "title": "Breakfast Cookies Recipe",
+  "summary": "עוגיות בוקר קלות שמותאמות אישית עם אגוזים, זרעים, פירות יבשים ושוקולד.",
   "category": "cookies",
-  "kosher": "unknown",
+  "kosher": "parve",
   "tags": [
-   "healthy"
+   "vegetarian",
+   "quick",
+   "kid_friendly"
   ],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "key_ingredients": [
+   "שיבולת שועל",
+   "חמאת שקדים",
+   "ביצים",
+   "סירופ מייפל",
+   "אפלסוס"
+  ],
+  "ingredients": [
+   "2 large eggs (*)",
+   "½ cup (120ml) unsweetened applesauce (or 1 large ripe banana, mashed**)",
+   "½ cup (120ml) unsweetened almond butter",
+   "⅓ cup (80ml) pure maple syrup",
+   "2 cups (200g) quick oats",
+   "1/2 tsp ground cinnamon (optional)",
+   "1/2 tsp sea salt",
+   "1 to 1.5 cups (100-200g) add-ins (see note***)"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line a large baking sheet with parchment paper.",
+   "Mix the eggs, applesauce (or mashed banana), almond butter, and pure maple syrup together in a large mixing bowl until creamy. Note: if your almond butter has been chilling in the refrigerator, microwave it for 30 seconds without the lid on or until it is warm enough to stir easily.",
+   "Add the oats, ground cinnamon and sea salt, and mix until everything is well combined. This mixture will seem wet and sticky. This is normal.",
+   "Add 1 to 1.5 cups of nuts, seeds, dried fruit, and chocolate chips. I use ⅓ cup of semi-sweet chocolate chips, ¼ cup dried cranberries, ¼ cup pumpkin seeds, and ¼ cup hemp seeds. Mix well until everything is combined.",
+   "Spoon the cookie dough onto the prepared baking sheet, making any size cookies you want. Note that the dough does not stick together on its own, so you will need to form the cookies into the shape you want. I use the spoon to do this.",
+   "Bake on the center rack of the preheated oven for 9-12 minutes, or until the cookies appear set up. I make large cookies, so I bake them for 12 minutes. Smaller cookies require slightly less time.",
+   "Allow the cookies to cool for at least 15 minutes before moving them. Cookies have a tendency to crumble when they are still warm, but they set up after they have cooled."
+  ],
+  "total_time": 20,
+  "yields": "9 cookies",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "63cdce9d82",
@@ -1486,22 +1696,54 @@
   "id": "1dbe77aa2e",
   "date": "2025-02-27",
   "url": "https://www.theroastedroot.net/carrot-cake-breakfast-bars/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2025/02/almond-flour-carrot-cake-breakfast-bars-6.jpg",
   "notes": [],
-  "title": "Carrot Cake Breakfast Bars",
-  "summary": "ברים לארוחת בוקר בטעם עוגת גזר, מאתר The Roasted Root.",
+  "title": "Carrot Cake Breakfast Bars Recipe",
+  "summary": "ברי ארוחת בוקר בטעם עוגת גזר, עם חמאת שקדים וקמח שקדים, ללא גלוטן.",
   "category": "breakfast",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "gluten_free",
+   "quick"
+  ],
+  "key_ingredients": [
+   "חמאת שקדים",
+   "קמח שקדים",
+   "גזר",
+   "ביצים",
+   "תפוח"
+  ],
+  "ingredients": [
+   "2 large eggs",
+   "½ cup unsweetened almond butter",
+   "2 Tbsp avocado oil (or melted coconut oil)",
+   "1 tsp pure vanilla extract",
+   "1 cup finely ground almond flour",
+   "⅓ cup coconut sugar (or brown sugar)",
+   "1/3 cup unsweetened shredded coconut",
+   "1.5 tsp ground cinnamon",
+   "1 tsp baking powder",
+   "½ tsp ground ginger",
+   "¼ tsp sea salt (to taste)",
+   "½ cup grated carrots",
+   "½ cup grated apple",
+   "½ cup raw pecans (or walnuts, chopped)",
+   "½ cup raisins (or dried cranberries)"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line a 8-inch baking pan with parchment paper.",
+   "In a large mixing bowl, stir together the eggs, almond butter, avocado oil, and vanilla extract until well combined. If your almond butter has been chilling in the refrigerator, microwave it for 30 seconds, or until it is easy to stir but not too hot. Note: you can also use a food processor to prepare this recipe instead of mixing everything in a large bowl.",
+   "Add the rest of the breakfast bar ingredients to the mixing bowl and mix well until everything is combined and a thick batter forms.",
+   "Spread the carrot cake mixture into an even layer in the prepared baking pan.",
+   "Bake on the center rack of the preheated oven for 15 to 18 minutes, or until the edges are golden brown and the mixture appears to be set up."
+  ],
+  "total_time": 33,
+  "yields": "9 bars",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "4c0d24d30b",
@@ -1781,27 +2023,47 @@
   "id": "f50dcc3172",
   "date": "2025-02-09",
   "url": "https://hungryhappens.net/healthy-orange-carrot-cake/",
-  "site": null,
+  "site": "hungryhappens.net",
   "kind": "web",
-  "image": null,
+  "image": "https://hungryhappens.net/wp-content/uploads/2025/02/IMG_7264-scaled.jpg",
   "notes": [],
   "title": "Healthy Orange Carrot Cake",
-  "summary": "עוגת גזר ותפוז בגרסה בריאה, לפי הכתובת באתר hungryhappens.",
+  "summary": "עוגת גזר בריאה וחלקית עם קמח שקדים, תפוז ותבלינים, ללא גלוטן.",
   "category": "cake",
-  "kosher": "unknown",
+  "kosher": "parve",
   "tags": [
+   "vegetarian",
+   "gluten_free",
    "healthy"
   ],
   "key_ingredients": [
    "גזר",
-   "תפוז"
+   "קמח שקדים",
+   "ביצים",
+   "תפוז",
+   "שמן זית"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "3 eggs, (lightly beaten)",
+   "2 tbs olive oil",
+   "1/2 organic navel orange, (zested)",
+   "1/4 cup granulated sweetener (of choice)",
+   "1 cup packed coarsely grated carrot",
+   "1 cup almond flour",
+   "1 tsp cinnamon",
+   "1/4 tsp ground cardamom",
+   "pinch ground ginger",
+   "1/4 tsp salt",
+   "1 tsp baking powder"
+  ],
+  "steps": [
+   "Preheat oven to 350℉. Line a 6 inch round cake pan with parchment paper.",
+   "In a large bowl, add in the eggs, olive oil, orange zest, sugar, grated carrot and mix until combined. Next, gradually add in the almond flour, spices, baking powder and mix together until smooth. Transfer batter to the cake pan and spread out evenly. Bake for 35-40 minutes or until toothpick comes out clean. Allow to set in the pan for 10 minutes then transfer to a wire rack and let cool completely. Top with powdered sugar or coconut shreds and orange zest."
+  ],
+  "total_time": 40,
+  "yields": "6 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "636139e7ca",
@@ -2172,29 +2434,43 @@
   "id": "3d107c115c",
   "date": "2025-01-25",
   "url": "https://hungryhappens.net/healthy-4-ingredient-banana-bread-bars-gluten-free/",
-  "site": null,
+  "site": "hungryhappens.net",
   "kind": "web",
-  "image": null,
+  "image": "https://hungryhappens.net/wp-content/uploads/2025/01/IMG_8046.jpg",
   "notes": [],
-  "title": "4-Ingredient Banana Bread Bars (Gluten-Free)",
-  "summary": "ברי לחם בננה בריאים וללא גלוטן מ-4 מרכיבים, מתוך אתר Hungry Happens.",
-  "category": "bread_pastry",
-  "kosher": "unknown",
+  "title": "Healthy 4 Ingredient Banana Bread Bars",
+  "summary": "ברים בטעם לחם בננה, עשויים מבננה, חמאת בוטנים וקמח שקדים, ללא גלוטן.",
+  "category": "snack",
+  "kosher": "parve",
   "tags": [
+   "vegan",
+   "vegetarian",
    "gluten_free",
-   "healthy"
+   "healthy",
+   "quick"
   ],
   "key_ingredients": [
-   "בננה",
-   "לחם בננה",
-   "ללא גלוטן"
+   "בננות",
+   "חמאת בוטנים",
+   "קמח שקדים",
+   "שוקולד מריר"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "4 bananas, (mashed)",
+   "1/2 heaping cup all natural peanut butter",
+   "1 tsp vanilla extract (optional)",
+   "2 cups almond flour",
+   "pinch salt",
+   "1/3 cup chopped dark chocolate"
+  ],
+  "steps": [
+   "Preheat oven to 350℉. Line a 8x8 inch brownie pan with parchment paper.",
+   "To a large bowl, add in and mash the bananas, then add the peanut butter, vanilla, almond flour, salt and mix until combined - you should have a thick mixture. Lastly fold in your chopped chocolate (reserving a few pieces for the top). Transfer mixture into the brownie pan, press down and spread out evenly with a rubber spatula. Top with more chopped chocolate. Bake for 25-30 minutes or until golden brown on top and a toothpick comes out clean. Remove from oven and allow to cool completely before slicing."
+  ],
+  "total_time": 30,
+  "yields": "9 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "6d4a67d127",
@@ -2449,25 +2725,55 @@
   "id": "27d452f2dc",
   "date": "2025-01-10",
   "url": "https://www.theroastedroot.net/cranberry-orange-muffins/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2025/01/cranberry-orange-muffins-7.jpg",
   "notes": [],
   "title": "Cranberry Orange Muffins",
-  "summary": "מאפינס חמוציות ותפוז, מתאימים לארוחת בוקר או לחטיף.",
+  "summary": "מאפינס בריא משיבולת שועל עם תפוז וחמוציות, מוקפד במייפל.",
   "category": "breakfast",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "חמוציות",
-   "תפוז"
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "sugar_free",
+   "healthy",
+   "quick"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "key_ingredients": [
+   "שיבולת שועל",
+   "מייפל",
+   "חמוציות",
+   "תפוז",
+   "ביצים"
+  ],
+  "ingredients": [
+   "2 cups quick oats",
+   "2 tsp baking powder",
+   "3/4 tsp sea salt",
+   "1 cup unsweetened applesauce",
+   "2 large eggs",
+   "½ cup pure maple syrup",
+   "½ cup avocado oil",
+   "2 tsp pure vanilla extract (optional)",
+   "2 Tbsp orange zest (*)",
+   "⅔ cup dried cranberries"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line a muffin tin with paper liners.",
+   "Transfer the oats to a high-powered blender and blend on a low speed for 1-2 minutes, until a flour forms.",
+   "Add the baking powder and sea salt to the blender and blend a little longer to combine all of the dry ingredients.",
+   "Mix the unsweetened applesauce, eggs, pure maple syrup, avocado oil and pure vanilla extract in a large bowl. Whisk until the wet ingredients are well combined.",
+   "Add the flour mixture into the bowl with the wet ingredients and mix until a smooth batter forms.",
+   "Mix the orange zest and dried cranberries into the muffin batter.",
+   "Pour muffin batter into the prepared muffin tray, filling the muffin holes all the way up.",
+   "If you’d like, sprinkle more dried cranberries on the tops of the muffins. Bake on the center rack of the preheated oven for 20-22 minutes, or until the muffins are cooked through.",
+   "Insert a digital thermometer into the center of one of the muffins to take its internal temperature. Muffins are cooked through when they reach an internal temperature of 190 degrees. The texture of muffins is best between 190 and 205 degrees Fahrenheit.",
+   "Allow the muffins to cool completely before removing them from the muffin pan and peeling the muffin papers off to eat the muffins. If you peel off the paper liners when the muffins are still warm, you’ll lose a good portion of the muffin to the paper."
+  ],
+  "total_time": 30,
+  "yields": "10 muffins",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "49db9288d6",
@@ -3497,27 +3803,42 @@
   "id": "2855f4ad7b",
   "date": "2024-10-17",
   "url": "https://hungryhappens.net/4-ingredient-carrot-bread-vegan-refined-sugar-free/",
-  "site": null,
+  "site": "hungryhappens.net",
   "kind": "web",
-  "image": null,
+  "image": "https://hungryhappens.net/wp-content/uploads/2024/04/IMG_4820-scaled.jpg",
   "notes": [],
-  "title": "4-Ingredient Carrot Bread",
-  "summary": "לחם גזר פשוט מארבעה מרכיבים, טבעוני וללא סוכר מזוקק לפי כתובת הקישור.",
+  "title": "4 Ingredient Carrot Apple Bread (Vegan)",
+  "summary": "לחם גזר ותפוחים טבעוני וקל הכנה, עם אגוזים וצימוקים.",
   "category": "bread_pastry",
-  "kosher": "unknown",
+  "kosher": "parve",
   "tags": [
    "vegan",
-   "sugar_free"
+   "vegetarian"
   ],
   "key_ingredients": [
-   "גזר"
+   "קמח מתפח עצמי",
+   "מחית תפוחים",
+   "גזר",
+   "אגוזי מלך"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "3 cups self rising flour",
+   "1 tsp cinnamon",
+   "2 cups unsweetened applesauce",
+   "3/4 cup thin shredded carrots",
+   "1/2 cup chopped walnuts",
+   "1/3 cup raisins or chopped dates",
+   "1/4 cup granulated sweetener (of choice)"
+  ],
+  "steps": [
+   "Preheat oven to 375℉. Line a 9x5 inch loaf pan with parchment paper.",
+   "For HOMEMADE Self Rising Flour: 3 cups all purpose flour + 4½ tsp baking powder + 3/4 tsp salt. Whisk together until combined.",
+   "In a large bowl, using a rubber spatula, mix self rising flour, cinnamon and applesauce until fully incorporated. Fold in the carrots (and any additional add ins you chose; I only added in walnuts to mine). Transfer the batter to your loaf pan and flatten out evenly. Bake for 50-55 or until toothpick comes out clean. Allow to set in pan for 5 minutes then transfer to a wire rack to fully cool prior to slicing."
+  ],
+  "total_time": 55,
+  "yields": "12 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "8269e21cc7",
@@ -4303,22 +4624,49 @@
   "id": "7cc6830a16",
   "date": "2024-08-08",
   "url": "https://www.haaretz.co.il/food/recipes/2024-08-06/ty-article-recipe/00000191-1cd9-d1c6-a591-9cdfa8e30000",
-  "site": null,
+  "site": "haaretz.co.il",
   "kind": "web",
-  "image": null,
+  "image": "https://img.haarets.co.il/bs/00000191-1cde-da43-afdf-3ffe8fc90000/8b/ab/6f67dbad45cd9e14f2ba166a2f19/311947.jpg",
   "notes": [],
-  "title": "מתכון מאתר הארץ",
-  "summary": "מתכון מכתבה באתר הארץ מאוגוסט 2024; שם המנה לא מופיע בקישור.",
-  "category": "other",
-  "kosher": "unknown",
+  "title": "עוגת מנגו, ליים ושוקולד לבן",
+  "summary": "עוגה בחושה ורעננה עם מנגו, ליים וקוביות שוקולד לבן, מתוקה-חמצמצה.",
+  "category": "cake",
+  "kosher": "dairy",
   "tags": [],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
+  "key_ingredients": [
+   "מנגו",
+   "ליים",
+   "שוקולד לבן",
+   "קמח",
+   "שמנת חמוצה"
+  ],
+  "ingredients": [
+   "תבנית אינגליש גבוהה בגודל 10*21 או תבנית אחרת בגודל דומה (שימו לב — תבנית אינגליש חד פעמית היא קטנה מדי)",
+   "חומרים יבשים:",
+   "180 גרם (כוס ועוד 4 כפות) קמח לבן",
+   "1.5 כפיות אבקת אפייה",
+   "¼ כפית מלח",
+   "½ כפית קינמון",
+   "חומרים רטובים:",
+   "3 ביצים L",
+   "180 גרם (כוס פחות 2 כפות) סוכר",
+   "¼ כוס (כ-60 מ\"ל) שמן נייטרלי",
+   "80 גרם מחית מנגו (ראו את פינת הפרקטיקה בסוף המתכון להנחיות בנושא)",
+   "50 גרם שמנת חמוצה",
+   "תוספות:",
+   "50 גרם שוקולד לבן קצוץ דק",
+   "1 מנגו בינוני, מקולף ומגולען, בשרו חתוך לקוביות קטנות. מחוץ לעונה משתמשים בקוביות מנגו קפוא, מופשרות ומסוננות היטב, חתוכות לקוביות קטנות",
+   "קליפה מגוררת דק של ליים אחד",
+   "פילטים קצוצים של ליים אחד שלם (ראו את פינת הפרקטיקה בסוף המתכון להנחיות בנושא). אם אין ליים, משתמשים בלימון קטן",
+   "עלים מכמה גבעולי נענע חתוכים לרצועות"
+  ],
+  "steps": [
+   "מדליקים את התנור ל-170 מעלות (חום עליון ותחתון, לא במצב טורבו) ומרפדים את התבנית בנייר אפייה.לתוך קערה בינונית, מנפים את הקמח, אבקת האפייה, המלח והקינמון ומערבבים היטב לפיזור טוב.בקערה גדולה, טורפים את הביצים עם הסוכר עד שהסוכר נבלע לגמרי. מוסיפים את השמן ומחית המנגו וטורפים עד איחוד. מוסיפים את השמנת החמוצה ושוב, טורפים עד איחוד.בקערה קטנה, שמים את התוספות — השוקולד הקצוץ, קוביות המנגו, גרדת הליים, הליים הקצוץ ורצועות הנענע, ומערבבים.מוסיפים את תוכן קערת היבשים לקערת הרטובים וטורפים מעט, רק עד שהתערובת אחידה. מוסיפים את תוכן קערת התוספות ומקפלים במינימום תנועות, רק עד פיזור אחיד.יוצקים את הבלילה לתוך התבנית המרופדת ואופים כשעה, או מעט יותר, עד שהעוגה משחימה, היא קפיצית למגע וקיסם שננעץ בה יוצא עם פירורים לחים.מצננים את העוגה כחצי שעה מעל רשת בתוך התבנית, עד שהיא מתייצבת, ואז שולפים אותה מהתבנית בעזרת נייר האפייה ומצננים על הרשת ללא הנייר. פורסים כשהעוגה קרה לגמרי.פינת הפרקטיקה:במתכון משתמשים בקליפת ליים מגוררת וגם בפילטים של ליים. משתמשים כמובן באותו הפרי שתחילה מגררים ממנו את הקליפה (רק את החלק הירוק הדק, ללא הציפה המרירה) ואחרי זה מפלטים .איך מכינים פילטים קצוצים של ליים? קוטמים את שני הקצוות של הליים כך שיתגלה בשר הפלחים. מעמידים את הליים על אחד הקצוות הקטומים ובעזרת סכין חדה, מסירים את הקליפה לאורך הפרי, מלמעלה למטה, סביב-סביב, תוך גילוי בשר הפלחים. אחרי שכל הליים מקולף הן מהקליפה הירקרקה והן מהציפה הלבנה, מחזיקים אותו ביד אחת ובעזרת סכין חדה, ביד השנייה חותכים ממנו את הפלחים לפי קרום ההפרדה ביניהם. אחרי שכל הפלחים ללא הציפה הלבנה חולצו, קוצצים אותם לקוביות. רצוי מאוד לעשות את כל התהליך בעזרת סכין חדה כדי לחתוך את הפילטים מבלי לשחרר מהם את המיץ.איך מכינים מחית מנגו? שלוש אופציות:אם מכינים את המחית ממנגו טרי: מקלפים ומגלענים אותו, חותכים את בשרו גס וטוחנים היטב בקערה הקטנה של מעבד מזון. ממנגו טרי בינוני ששוקל כ-250 גרם מקבלים קצת פחות מ-200 גרם מחית. כלומר, הוא יספיק לשתי עוגות כאלה.מחוץ לעונה, אפשר להכין את המחית מקוביות מנגו קפואות שמוצאים במקפיאים בסופר. חשוב להפשיר את הקוביות לגמרי ולסנן היטב לפני שטוחנים.בחנויות שמתמחות בקונדיטוריה ניתן לרכוש מחיות מוכנות וקפואות של פירות שונים, כולל מנגו, בקופסאות במשקל 1 קילו. אם יש לכם שימוש במחיות כאלה וגודל הקופסה לא משמש גורם הרתעה, זו אופציה נוחה. יש להפשיר את הכמות הדרושה לעוגה לקראת השימוש."
+  ],
   "total_time": null,
   "yields": null,
-  "complete": false,
-  "extracted": false
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "304a50ca69",
@@ -4573,25 +4921,52 @@
   "id": "156a84a5d1",
   "date": "2024-06-09",
   "url": "https://www.theroastedroot.net/almond-flour-breakfast-bars/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2024/06/almond-flour-breakfast-bars-6.jpg",
   "notes": [],
   "title": "Almond Flour Breakfast Bars",
-  "summary": "חטיפי בוקר מקמח שקדים, לפי קישור מאתר The Roasted Root.",
+  "summary": "חטיפי בוקר ללא גלוטן מבננה, קמח שקדים ואוכמניות.",
   "category": "breakfast",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "קמח שקדים",
-   "ברים לארוחת בוקר"
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "gluten_free",
+   "sugar_free",
+   "quick"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "key_ingredients": [
+   "בננה",
+   "קמח שקדים",
+   "אוכמניות",
+   "סירופ מייפל"
+  ],
+  "ingredients": [
+   "2 large ripe bananas (mashed*)",
+   "2 Tbsp pure maple syrup",
+   "1 large egg",
+   "1 tsp vanilla extract",
+   "1 1/2 cups finely ground almond flour",
+   "½ cup shredded coconut",
+   "½ tsp baking powder",
+   "1.5 tsp ground cinnamon (optional)",
+   "1/2 tsp sea salt",
+   "1 cup fresh blueberries",
+   "½ cup chopped pecans (sunflower seeds, or pumpkin seeds, optional)"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line an 8” x 8” square baking pan with parchment paper.",
+   "Mash the bananas in a large mixing bowl until creamy. Add in the pure maple syrup, egg, and vanilla extract and mix well until combined. Note: You can also prepare the dough in a food processor to save time by adding all of the ingredients except for the blueberries to a food processor and blending.",
+   "Add the almond flour, shredded coconut, baking powder, ground cinnamon and sea salt (the dry ingredients) to the bowl with the wet ingredients and mix until a thick dough forms.",
+   "Fold in the fresh blueberries and chopped nuts (or seeds) until well-distributed throughout the dough.",
+   "Transfer the breakfast bar mixture to the prepared pan and use a rubber spatula or spoon to spread it into an even layer. If you’d like, press extra blueberries, shredded coconut, and/or nuts and seeds into the top of the dough. I like doing this because it’s pretty!",
+   "Bake on the center rack of the preheated oven for 22 to 25 minutes, or until the edges are golden brown. Baked goods are fully cooked once they reach an internal temperature of 190 degrees Fahrenheit. Insert a digital thermometer into the center of the bars to check for doneness. As long as the bars are 190 or higher, they are fully cooked.",
+   "Allow the bars to cool completely before slicing them and serving. The slices will come out cleaner if the bars are at room temperature (or cooler) upon slicing. Warm bars have a tendency to crumble a bit. Serve with a smear of almond butter, sunflower seed butter, creamy peanut butter, or regular butter on top!"
+  ],
+  "total_time": 32,
+  "yields": "9 bars",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "7cbc30dcbe",
@@ -4801,22 +5176,43 @@
   "id": "f15554d4c8",
   "date": "2024-02-18",
   "url": "https://hungryhappens.net/flourless-cottage-cheese-bread-5-ingredients/",
-  "site": null,
+  "site": "hungryhappens.net",
   "kind": "web",
-  "image": null,
+  "image": "https://hungryhappens.net/wp-content/uploads/2023/05/IMG_2150-scaled.jpg",
   "notes": [],
-  "title": "Flourless Cottage Cheese Bread",
-  "summary": "לחם ללא קמח מקוטג' בחמישה מרכיבים בלבד.",
+  "title": "Flourless Cottage Cheese Bread Loaf",
+  "summary": "לחם ללא קמח מקוטג' ושיבולת שועל, עשיר בחלבון ופשוט להכנה.",
   "category": "bread_pastry",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian",
+   "sugar_free",
+   "high_protein",
+   "healthy"
+  ],
+  "key_ingredients": [
+   "קוטג'",
+   "שיבולת שועל",
+   "ביצים"
+  ],
+  "ingredients": [
+   "2 cups cottage cheese",
+   "1½ cups rolled oats",
+   "4 eggs",
+   "2 tbs olive oil",
+   "1 tbs baking powder",
+   "1/4 tsp salt"
+  ],
+  "steps": [
+   "Preheat your oven to 350℉ Line a 9x5 inch loaf pan with parchment paper.",
+   "Strain your cottage cheese of its liquid as best you can and discard the liquid.",
+   "Add all the ingredients to your blender and pulse until mostly smooth. Pour the batter into your pan and bake for 35-40 minutes or until toothpick comes out clean. I loosely covered mine with foil for the last 15 minutes because it was getting too tan on top.",
+   "Allow to set in the pan for 5 minutes then transfer to a wire rack to cool for 10 minutes prior to slicing."
+  ],
+  "total_time": 40,
+  "yields": "8 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "3fc4d7d2b4",
@@ -4900,22 +5296,48 @@
   "id": "7da8505b93",
   "date": "2024-02-03",
   "url": "https://www.atmag.co.il/%D7%9E%D7%AA%D7%9B%D7%95%D7%9F-%D7%9E%D7%A8%D7%A7-%D7%AA%D7%99%D7%A8%D7%A1-%D7%A2%D7%9D-%D7%98%D7%95%D7%95%D7%99%D7%A1%D7%98/",
-  "site": null,
+  "site": "atmag.co.il",
   "kind": "web",
-  "image": null,
+  "image": "https://medias.atmag.co.il/www/uploads/2024/01/shutterstock_1155677239-1140x641.jpg",
   "notes": [],
-  "title": "מרק תירס עם טוויסט",
-  "summary": "מתכון למרק תירס בגרסה מיוחדת, מאתר אטמג.",
+  "title": "מרק תירס עם ג'ינג'ר וסלרי",
+  "summary": "מרק תירס קרמי ומתקתק עם ג'ינג'ר וסלרי, מוכן תוך כחצי שעה.",
   "category": "soup",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
+  "kosher": "parve",
+  "tags": [
+   "vegan",
+   "vegetarian",
+   "gluten_free",
+   "sugar_free",
+   "quick"
+  ],
+  "key_ingredients": [
+   "תירס",
+   "בצל",
+   "סלרי",
+   "ג'ינג'ר"
+  ],
+  "ingredients": [
+   "2 בצלים קצוצים",
+   "2 כפות שמן קנולה",
+   "1/2 כפית שורש ג'ינג'ר טרי, מגורר",
+   "4 כוסות גרגירי תירס קפואים או טריים",
+   "5 כוסות מים",
+   "5 ענפי סלרי (עם העלים)",
+   "1 כפית מלח",
+   "1/2 כפית פלפל שחור גרוס"
+  ],
+  "steps": [
+   "מאדים את הבצלים בשמן בסיר עד שהם שקופים. מוסיפים את הג'ינג'ר ומאדים עוד דקה.",
+   "מוסיפים את התירס, המים והסלרי, מרתיחים, מנמיכים את האש ומבשלים מכוסה כ-20 דקות.",
+   "מוציאים כוס מהמרק ללא נוזלים ושומרים בצד.",
+   "מתבלים במלח ובפלפל, ומרסקים את המרק למחית סמיכה בעלת מרקם גס.",
+   "מחזירים לסיר את הכוס ששמרנו, מערבבים ומתקנים תיבול."
+  ],
   "total_time": null,
   "yields": null,
-  "complete": false,
-  "extracted": false
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "c64e2a2e74",
@@ -5223,51 +5645,89 @@
   "id": "1adc02cda9",
   "date": "2024-01-28",
   "url": "https://hungryhappens.net/healthy-whole-orange-blender-cake/",
-  "site": null,
+  "site": "hungryhappens.net",
   "kind": "web",
-  "image": null,
+  "image": "https://hungryhappens.net/wp-content/uploads/2024/01/IMG_9848-scaled.jpg",
   "notes": [],
   "title": "Healthy Whole Orange Blender Cake",
-  "summary": "עוגת תפוז שלם שמעורבלת בבלנדר, בריאה ופשוטה להכנה.",
+  "summary": "עוגת תפוז בלנדר בריאה שמכינים עם התפוז השלם, כולל הקליפה.",
   "category": "cake",
-  "kosher": "unknown",
-  "tags": [],
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian",
+   "healthy"
+  ],
   "key_ingredients": [
    "תפוז שלם",
    "שיבולת שועל",
-   "יוגורט יווני"
+   "ביצים",
+   "סירופ מייפל"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "1 whole Navel orange (organic)",
+   "3 eggs",
+   "2 cups rolled oats",
+   "2 tsp baking powder",
+   "1/4 tsp salt",
+   "1/4 cup olive oil",
+   "1/3 cup Greek yogurt",
+   "3/4 cup maple syrup",
+   "1 tsp vanilla extract",
+   "3/4 cup powdered sugar",
+   "1/2 orange (zested then juiced)"
+  ],
+  "steps": [
+   "Preheat your oven to 350℉ Line an 8 inch round pan with parchment paper or grease it.",
+   "Rinse and dry your orange. Remove any exterior stems and then quarter it. Remove any seeds. You are using the WHOLE ORANGE here - peel and all.",
+   "Add the ingredients to your blender or food processor in the order listed above. Blend till smooth and then pour the batter into your pan. Bake for 50 minutes to an hour or until top of cake is golden. Remove from oven and allow to set in the pan for 15 minutes then transfer to a wire rack to fully cool.",
+   "Optional Icing:",
+   "Whisk together the ingredients till smooth. Drizzle on cake when fully cooled."
+  ],
+  "total_time": 60,
+  "yields": "10 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "84f7ead97d",
   "date": "2024-01-24",
   "url": "https://www.raymondareanews.com/5-lemon-blueberry-oatmeal-bars-recipes-you-cant-resist/",
-  "site": null,
+  "site": "raymondareanews.com",
   "kind": "web",
-  "image": null,
+  "image": "https://www.raymondareanews.com/wp-content/uploads/2024/01/5-Lemon-Blueberry-Oatmeal-Bars-Recipes-You-Cant-Resist.webp",
   "notes": [],
-  "title": "5 Lemon Blueberry Oatmeal Bars Recipes",
-  "summary": "אוסף של חמישה מתכונים לברי שיבולת שועל עם לימון ואוכמניות.",
+  "title": "Lemon-Blueberry Oatmeal Bars",
+  "summary": "אוסף של 5 וריאציות לחטיפי שיבולת שועל עם לימון ואוכמניות; כאן המתכון הקלאסי.",
   "category": "dessert",
-  "kosher": "unknown",
+  "kosher": "dairy",
   "tags": [],
   "key_ingredients": [
+   "שיבולת שועל",
    "לימון",
    "אוכמניות",
-   "שיבולת שועל"
+   "חמאה"
   ],
-  "ingredients": [],
-  "steps": [],
+  "ingredients": [
+   "2 כוסות שיבולת שועל מתקתקת (rolled oats)",
+   "1 כוס קמח",
+   "1/2 כוס חמאה מומסת",
+   "1/2 כוס דבש",
+   "1 כפית תמצית וניל",
+   "קליפה של לימון 1",
+   "1 כוס אוכמניות טריות"
+  ],
+  "steps": [
+   "מחממים תנור ל-350°F (175°C) ומורחים תבנית אפייה.",
+   "מערבבים בקערה שיבולת שועל, קמח, חמאה מומסת, דבש, וניל וקליפת לימון עד להתערבבות מלאה.",
+   "לוחצים שני שלישים מהתערובת לתוך התבנית.",
+   "מפזרים את האוכמניות באופן שווה על שכבת השיבולת.",
+   "מפוררים את שאר התערובת מעל האוכמניות.",
+   "אופים 25-30 דקות עד להזהבה, ומצננים לפני חיתוך לחטיפים."
+  ],
   "total_time": null,
   "yields": null,
-  "complete": false,
-  "extracted": false
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "48191b61fc",
@@ -5307,13 +5767,13 @@
   "id": "4e65539b76",
   "date": "2024-01-16",
   "url": "https://www.haaretz.co.il/food/10-recipes/2024-01-14/ty-article-magazine/0000017f-dbe7-df62-a9ff-dff7929c0000",
-  "site": null,
+  "site": "haaretz.co.il",
   "kind": "web",
-  "image": null,
+  "image": "https://img.haarets.co.il/bs/0000017f-dbe7-df62-a9ff-dff792850000/47/93/f784c64645abae702e660a7c2925/2471966236.jpg?precrop=1675,974,x25,y34&height=630&width=1200",
   "notes": [],
-  "title": "10 recipes – Haaretz",
-  "summary": "כתבה מאתר הארץ עם 10 מתכונים, לפי הכותרת בכתובת.",
-  "category": "other",
+  "title": "הכי פשוט, הכי טעים: כל הדרכים להכין מרק ירקות",
+  "summary": "כתבה מאגדת רעיונות ולינקים למתכוני מרק ירקות, ללא מתכון מלא.",
+  "category": "soup",
   "kosher": "unknown",
   "tags": [],
   "key_ingredients": [],
@@ -5322,7 +5782,7 @@
   "total_time": null,
   "yields": null,
   "complete": false,
-  "extracted": false
+  "extracted": true
  },
  {
   "id": "230bb2f1d0",
@@ -5618,26 +6078,59 @@
   "id": "e2029fbe50",
   "date": "2023-12-28",
   "url": "https://www.theroastedroot.net/almond-flour-cranberry-orange-coffee-cake/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2023/12/almond-flour-cranberry-orange-coffee-cake.jpg",
   "notes": [],
   "title": "Almond Flour Cranberry Orange Coffee Cake",
-  "summary": "עוגת קפה עשויה מקמח שקדים עם חמוציות ותפוז.",
+  "summary": "עוגת קפה ללא גלוטן עם חמוציות, תפוז וקראמבל פקאן.",
   "category": "cake",
-  "kosher": "unknown",
-  "tags": [],
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "gluten_free"
+  ],
   "key_ingredients": [
    "קמח שקדים",
    "חמוציות",
-   "תפוז"
+   "תפוז",
+   "שמן קוקוס"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "3 large eggs",
+   "1/2 cup coconut oil (melted, or avocado oil)",
+   "1/2 cup pure maple syrup",
+   "1 tsp vanilla extract",
+   "2 cups almond flour leveled",
+   "½ cup tapioca flour leveled",
+   "1/2 tsp ground cinnamon",
+   "1.5 tsp baking powder",
+   "½ tsp sea salt",
+   "1 Tbsp orange zest",
+   "1 cup fresh cranberries (halved)",
+   "⅔ cup almond flour",
+   "¾ cup raw pecans (chopped)",
+   "⅔ cup coconut sugar",
+   "5 Tbsp coconut oil (melted or melted butter)",
+   "1 ½ Tbsp ground cinnamon",
+   "Pinch sea salt"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line a 8-inch square pan with parchment paper. You can also use an 8-inch round pan or a 9-inch cake pan.",
+   "In a small bowl, stir together the ingredients for the streusel topping and set aside until ready to use.",
+   "Add the oil, eggs, pure maple syrup, and vanilla extract to a large mixing bowl and mix to combine the wet ingredients.",
+   "In a separate bowl, stir together the almond flour, tapioca flour, cinnamon, baking powder, and sea salt (dry ingredients).",
+   "Pour the dry mixture into the bowl with the wet mixture and mix until a smooth batter forms.",
+   "Cut the fresh cranberries in half, then toss them in 1 teaspoon of tapioca flour to prevent them from sinking during the baking process.",
+   "Stir in the orange zest and cranberries into the coffee cake batter.",
+   "Pour half of the coffee cake batter into the prepared pan and spread it into an even layer. Sprinkle half of the streusel topping mixture over the cake batter. Repeat for the remaining batter and the remaining crumble topping.",
+   "Cover the pan with aluminum foil and bake on the center rack of the oven for 30 minutes. Remove the foil and bake for another 15 to 20 minutes, or until the cake has set up and is golden brown around the edges.",
+   "This coffee cake will be fully baked once it reaches an internal temperature of 190 degrees F. You can insert a meat thermometer into the center of the cake to verify for doneness if you have a thermometer on hand."
+  ],
+  "total_time": 70,
+  "yields": "9 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "6a0f4a704f",
@@ -6281,123 +6774,263 @@
   "id": "91f312cf97",
   "date": "2023-10-22",
   "url": "https://www.theroastedroot.net/almond-flour-blackberry-crumb-bars/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2023/08/almond-flour-blackberry-crumb-bars-9.jpg",
   "notes": [],
   "title": "Almond Flour Blackberry Crumb Bars",
-  "summary": "משבצות פירור עם בלקברי וקמח שקדים.",
+  "summary": "פירורים מתוקים עם תחתית שברירית מקמח שקדים וממלא בלקברי.",
   "category": "dessert",
-  "kosher": "unknown",
-  "tags": [],
+  "kosher": "parve",
+  "tags": [
+   "vegan",
+   "vegetarian",
+   "gluten_free",
+   "sugar_free"
+  ],
   "key_ingredients": [
    "קמח שקדים",
-   "בלקברי"
+   "פטל שחור",
+   "שמן קוקוס",
+   "סירופ מייפל"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "2 ½ cups superfine almond flour",
+   "4 Tbsp coconut oil*",
+   "3 Tbsp pure maple syrup",
+   "Pinch sea salt",
+   "3 cups fresh or frozen blackberries",
+   "3 Tbsp water",
+   "2 Tbsp pure maple syrup",
+   "1 Tbsp tapioca flour",
+   "Pinch sea salt"
+  ],
+  "steps": [
+   "Prepare the Crust and Topping:",
+   "Preheat the oven to 350 degrees F and line an 8-inch square baking pan with parchment paper.",
+   "Add all of the ingredients for the shortbread crust and topping to a large bowl or mixing bowl and mix well until the ingredients are combined. No need to separate the dry ingredients from the wet ingredients - they can all be mixed together simultaneously. The mixture should resemble a fairly dry cookie dough.",
+   "Measure out ½ cup of the dough and set it aside to use as the crumble topping.",
+   "Transfer the remaining crust mixture into the parchment-lined pan and press it into an even layer. Poke several holes into the dough with a fork.",
+   "Bake the crust on the center rack of the preheated oven for 10-12 minutes or until the crust is golden brown around the edges.",
+   "Prepare the Blackberry Filling:",
+   "Add all of the ingredients for the blackberry filling to a medium saucepan and mix well. Cover the pan and heat over medium-high heat and bring the mixture to a full boil. Once boiling, reduce the heat to medium and mash the blackberries into smaller pieces using a fork or back of a spoon. Continue cooking and stirring until the filling is thick, about 3 to 5 minutes.",
+   "Make the Blackberry Bars:",
+   "Pour the blackberry filling mixture over the prepared crust and spread it evenly over the crust.",
+   "Sprinkle the remaining crumble mixture over the blackberry layer.",
+   "Bake bars on the center rack (still at 350) for 20 to 25 minutes, or until the crumb topping is golden brown and the blackberry mixture is bubbly.",
+   "Remove the bars from the oven and allow them to cool completely before slicing and serving. To speed up this process, you can allow the bars to cool for 10-15 minutes (until the pan is cool enough to touch), then transfer your bars to the refrigerator to chill the rest of the way.",
+   "Transfer the bars to a cutting board and use a sharp knife to cut individual bars.",
+   "Store bars in an airtight container in the refrigerator for up to 7 days. The bars can be stored at room temperature covered in plastic wrap, but any longer than 2 days, I would recommend refrigeration. You can also freeze the bars in a freezer bag or freezer-safe container for up to 3 months."
+  ],
+  "total_time": 50,
+  "yields": "9 bars",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "b99f5aa501",
   "date": "2023-10-19",
   "url": "https://www.theroastedroot.net/apple-oatmeal-breakfast-cake/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2023/10/oatmeal-apple-breakfast-cake-6.jpg",
   "notes": [],
-  "title": "Apple Oatmeal Breakfast Cake",
-  "summary": "עוגת בוקר עשירה בתפוחים ושיבולת שועל.",
+  "title": "עוגת תפוחים ושיבולת שועל לארוחת בוקר",
+  "summary": "עוגת בוקר תפוחים וקינמון המוכנה משיבולת שועל, עם פחות סוכר ושומן מעוגה רגילה.",
   "category": "breakfast",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "תפוחים",
-   "שיבולת שועל"
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "sugar_free",
+   "healthy"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "key_ingredients": [
+   "שיבולת שועל",
+   "תפוח",
+   "סירופ מייפל",
+   "ביצים"
+  ],
+  "ingredients": [
+   "2 cups rolled oats",
+   "2 tsp baking powder",
+   "3/4 tsp sea salt",
+   "2 tsp pumpkin spice*",
+   "2 large eggs",
+   "1/2 cup avocado oil*",
+   "1/2 cup pure maple syrup",
+   "1/2 cup unsweetened applesauce",
+   "1 ½ tsp pure vanilla extract (optional)",
+   "1 large apple (chopped or grated, about 2 cups)"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line a 8-inch square pan or round cake pan with parchment paper. I strongly recommend using parchment paper as opposed to cooking spray for this recipe to make it easier to get the cake out of the pan.",
+   "Transfer the oats to a high-speed blender and blend for 30 seconds to 1 minute, or until a flour forms. Add the rest of the dry ingredients (baking powder sea salt, and pumpkin pie spice) to the blender and blend for a few seconds to combine.",
+   "Combine the eggs, avocado oil, applesauce, pure maple syrup, and vanilla extract in a large bowl and mix well until everything is combined.",
+   "Transfer the dry ingredients to the mixing bowl with the wet ingredients and mix well.",
+   "Stir the chopped apples (or shredded apples) into the cake batter. Note: if you'd like to toss the apples in 1 tablespoon of flour to prevent them from sinking to the bottom of the pan, you can!",
+   "Pour the cake batter into the prepared pan and spread it into an even layer using a rubber spatula. If you'd like, you can add more apple pieces to the top of the batter.",
+   "Bake for 23 to 28 minutes in the preheated oven, or until the top of the cake is golden brown. Cakes are fully baked when they reach an internal temperature of 190 degrees F. You can insert an instant read thermometer into the center of the cake to verify it is done.",
+   "Remove the cake from the oven and allow it to cool completely to room temperature.",
+   "Pull on the edges of the parchment paper to release the cake from the pan and transfer it to a cutting board. Slice the cake into individual slices and enjoy!",
+   "If you're eating this cake for breakfast, I recommend pairing it with a quality protein source like Greek yogurt, scrambled eggs, leftover animal protein, etc."
+  ],
+  "total_time": 40,
+  "yields": "9 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "069ef8b35d",
   "date": "2023-10-19",
   "url": "https://www.theroastedroot.net/almond-flour-lemon-cake/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2023/04/grain-free-lemon-cake-5.jpg",
   "notes": [],
-  "title": "Almond Flour Lemon Cake",
-  "summary": "עוגת לימון עשויה מקמח שקדים.",
+  "title": "עוגת לימון מקמח שקדים",
+  "summary": "עוגת לימון לחה ומתוקה במידה, מוכנה עם קמח שקדים וסירופ מייפל.",
   "category": "cake",
-  "kosher": "unknown",
-  "tags": [],
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "gluten_free"
+  ],
   "key_ingredients": [
    "קמח שקדים",
-   "לימון"
+   "לימון",
+   "ביצים",
+   "סירופ מייפל"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "2/3 cup (158ml or 5.3oz) avocado oil*",
+   "2/3 cup (158ml or 5.3oz) pure maple syrup",
+   "3 lemons (zested and juiced (about ⅓ cup (74ml) of juice and over 1 Tbsp of zest))",
+   "3 large eggs",
+   "1 tsp pure vanilla extract (optional)",
+   "3 cups (340g or 12oz) almond flour",
+   "½ cup (65g or 2.2oz) tapioca flour",
+   "1 1/2 tsp baking powder",
+   "1 tsp salt",
+   "1 cup (120g or 4.2oz) confectioner’s sweetener**",
+   "2 Tbsp (15ml) lemon juice or water"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line an 8-inch springform cake pan with a circle of parchment paper.",
+   "In a large bowl, whisk together the avocado oil, pure maple syrup, eggs, lemon juice, lemon zest, and vanilla extract until everything is well-combined.",
+   "In a separate bowl, stir together the dry ingredients (almond flour, tapioca flour, baking powder, and sea salt) until combined.",
+   "Transfer the dry ingredients to the bowl with the wet ingredients and mix well until a smooth batter forms.",
+   "Pour the cake batter into the prepared pan and cover it with foil (this will prevent the top of the cake from getting darker than golden brown). Bake for 30 minutes with the foil on, then remove the foil and bake for another 15 to 25 minutes, or until the cake tests clean.",
+   "Cake is fully cooked once it reaches an internal temperature of 190 degrees F. you can check the temperature by inserting an instant read thermometer into the center of the cake.",
+   "Allow the cake to cool completely before releasing it from the cake pan."
+  ],
+  "total_time": 55,
+  "yields": "1 cake",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "a123b12de5",
   "date": "2023-10-19",
   "url": "https://www.theroastedroot.net/apple-coffee-cake-paleo/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2022/01/paleo-apple-coffee-cake.jpg",
   "notes": [],
   "title": "Paleo Apple Coffee Cake",
-  "summary": "עוגת קפה עם תפוחים בסגנון פליאו.",
+  "summary": "עוגת קפה תפוחים ללא דגן עם קמח שקדים, סירופ מייפל וקרומית פקאן וקינמון.",
   "category": "cake",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "תפוחים",
-   "קינמון"
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "gluten_free",
+   "sugar_free"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "key_ingredients": [
+   "קמח שקדים",
+   "תפוח",
+   "סירופ מייפל",
+   "פקאן",
+   "שמן קוקוס"
+  ],
+  "ingredients": [
+   "2 large eggs",
+   "¼ cup coconut oil",
+   "½ cup pure maple syrup or honey",
+   "½ tsp lemon juice or cider vinegar",
+   "2 cups Bob’s Red Mill Super Fine Almond Flour",
+   "½ tsp baking soda",
+   "¼ tsp sea salt",
+   "1 Gala apple (peeled, cored and chopped (about 1 cup)*)",
+   "2/3 cup Super Fine Almond Flour",
+   "3/4 cup raw pecans (chopped)",
+   "5 Tbsp coconut oil (or butter, melted)",
+   "⅔ cup coconut sugar**",
+   "Pinch sea salt",
+   "1 ½ Tbsp ground cinnamon"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees F. Line an 8-inch square baking pan with parchment paper.",
+   "In a mixing bowl, whisk together the eggs, melted coconut oil, pure maple syrup, and lemon juice until well-combined.",
+   "Add the almond flour, baking soda, and sea salt and stir well until a thick dough forms.",
+   "Stir in the chopped apple until well-incorporated.",
+   "In a separate bowl, stir together all of the ingredients for the streusel topping. It will be fairly dry and crumbly - this is normal.",
+   "Transfer half of the coffee cake mixture to the lined baking sheet and smooth it into an even layer. Follow this up by sprinkling half of the streusel mixture over the cake batter evenly. Repeat for the remaining cake batter and streusel mixture (it’s normal for the cake batter to be thick and sticky, so do your best to smooth the layers with a rubber spatula, but it doesn’t need to be perfect!).",
+   "Cover the coffee cake with foil and bake for 30 minutes. The foil will protect the topping from burning. Remove the coffee cake from the oven and discard the foil. Place the coffee cake back in the oven and continue baking without the foil for another 15 to 20 minutes, or until the cake has set up and is golden-brown around the edges. Cakes are fully cooked and have the best texture when they reach an internal temperature between 190 and 205 degrees Fahrenheit. Insert a digital thermometer into the center of the cake to check for doneness.",
+   "Allow the coffee cake to cool for at least 15 minutes before slicing and serving. The coffee cake falls apart easily if it is sliced while it is still warm, but if it slices into clean slices once fully cooled."
+  ],
+  "total_time": 50,
+  "yields": "12 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "578fdca5a6",
   "date": "2023-10-01",
   "url": "https://theloopywhisk.com/2019/01/09/super-fudgy-healthy-brownies/",
-  "site": null,
+  "site": "theloopywhisk.com",
   "kind": "web",
-  "image": null,
+  "image": "https://theloopywhisk.com/wp-content/uploads/2019/01/Healthy-Brownies_730px-featured.jpg",
   "notes": [],
   "title": "Super Fudgy Healthy Brownies",
-  "summary": "בראוניז שוקולד רכים ועשירים, בגרסה בריאה יותר.",
+  "summary": "בראוניז שוקולד עשירים ולחים ללא גלוטן, ללא חלב ופליאו, עם קמח שקדים.",
   "category": "dessert",
-  "kosher": "unknown",
+  "kosher": "parve",
   "tags": [
+   "vegetarian",
+   "gluten_free",
    "healthy"
   ],
   "key_ingredients": [
-   "קקאו",
-   "שוקולד"
+   "שוקולד מריר",
+   "ביצים",
+   "סוכר קוקוס",
+   "קמח שקדים"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "4 1/2 oz (125 g) 80%+ dark chocolate, chopped",
+   "1/4 cup (50 g) coconut oil, softened at room temperature (but not melted)",
+   "3 medium eggs, room temperature",
+   "3/4 - 1 1/4 cups (100 - 175 g) coconut sugar (less if you're using chocolate with a lower cocoa solids percentage)",
+   "1 cup (90 g) almond flour",
+   "1/4 cup (30 g) cocoa powder",
+   "pinch of salt",
+   "1/2 - 1 cup dark chocolate chunks and chips (optional)"
+  ],
+  "steps": [
+   "Pre-heat the oven to 355 ºF (180 ºC) and line an 8x8 inch (20x20 cm) baking pan with greaseproof/baking paper.",
+   "In a heat-proof bowl above a pot of simmering water, melt the dark chocolate and coconut oil together. Set aside.",
+   "Using a stand mixer with the whisk attachment, or a hand mixer with the double beater attachments, whisk the eggs and coconut sugar until pale, fluffy and tripled in volume. This will take about 5 - 7 minutes.",
+   "Slowly drizzle in the melted chocolate while whisking on low speed. Whisk until the chocolate is fully incorporated.",
+   "Sift the almond flour, cocoa powder and salt into the egg-chocolate mixture, and gently fold in the dry ingredients (using a spatula) until no clumps remain.",
+   "Stir most of the chocolate chunks and chips into the brownie batter, then transfer the batter into the prepared baking pan. Smooth out the top, and sprinkle over the rest of the chocolate chunks and chips.",
+   "Bake in the pre-heated oven at 355 ºF (180 ºC) for 18 - 20 minutes, or until an inserted toothpick comes out with moist crumbs attached (for fudgy brownies) or even with some half-baked batter attached (for gooey brownies).",
+   "Serve the brownies either still warm or once cooled.",
+   "The healthy brownies keep well in a cool dry place in a closed container for 3 - 4 days."
+  ],
+  "total_time": 35,
+  "yields": "12 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "80c766e8e6",
@@ -6492,27 +7125,48 @@
   "id": "b5c89f2508",
   "date": "2023-09-13",
   "url": "https://www.theroastedroot.net/healthy-double-chocolate-oatmeal-cookies/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2023/08/double-chocolate-oatmeal-cookies-7.jpg",
   "notes": [],
   "title": "Healthy Double Chocolate Oatmeal Cookies",
-  "summary": "עוגיות שיבולת שועל בריאות עם שוקולד כפול.",
+  "summary": "עוגיות שוקולד בריאות עם בננה, חמאת שקדים ושיבולת שועל, מוכנות בפחות מחצי שעה.",
   "category": "cookies",
-  "kosher": "unknown",
+  "kosher": "parve",
   "tags": [
-   "healthy"
+   "vegetarian",
+   "healthy",
+   "quick"
   ],
   "key_ingredients": [
+   "בננות",
+   "חמאת שקדים",
    "שיבולת שועל",
-   "שוקולד"
+   "שוקולד צ'יפס"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "2 medium-sized ripe bananas (mashed (about ⅔ cup))",
+   "⅓ cup pure maple syrup",
+   "½ cup almond butter",
+   "1 tsp pure vanilla extract (optional)",
+   "1 cup quick oats",
+   "½ cup cocoa powder",
+   "1/2 tsp sea salt",
+   "⅔ cup chocolate chips"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line a large baking sheet with parchment paper. If you don’t have parchment paper, spray the cookie sheet with cooking spray.",
+   "Mash the bananas in a large mixing bowl until they are very creamy.",
+   "Add in the almond butter, pure maple syrup, and vanilla extract (if adding) and mix until the wet ingredients are combined.",
+   "Transfer the oats, cocoa powder and sea salt to the mixing bowl and combine the dry ingredients with the wet ingredients. Stir in the chocolate chips. The cookie dough will be very sticky - this is normal.",
+   "Use a spoon to drop mounds of cookie dough onto the prepared baking pan, making any size cookies you’d like. The dough doesn’t spread and remains roughly the same shape through the baking process so shape the dough according to how you want your cookies to look.",
+   "Bake on the center rack of the preheated oven for 10 to 15 minutes. For very small cookies, bake for 8-10 minutes, for medium sized cookies 10-12 minutes and for large cookies, 12 to 15 minutes. You’ll know the cookies are ready when they no longer have a glossy look and feel relatively firm when poked.",
+   "Remove the cookies from the oven and allow them to cool for 10 minutes before serving."
+  ],
+  "total_time": 22,
+  "yields": "12 cookies",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "d50d0e78ac",
@@ -6566,76 +7220,125 @@
   "id": "28b02fb557",
   "date": "2023-08-26",
   "url": "https://www.theroastedroot.net/double-chocolate-oatmeal-zucchini-bread/",
-  "site": null,
+  "site": "theroastedroot.net",
   "kind": "web",
-  "image": null,
+  "image": "https://www.theroastedroot.net/wp-content/uploads/2023/08/double-chocolate-zucchini-bread-6.jpg",
   "notes": [],
-  "title": "Double Chocolate Oatmeal Zucchini Bread",
-  "summary": "לחם זוקיני עם שיבולת שועל ושני סוגי שוקולד.",
+  "title": "Double Chocolate Zucchini Bread",
+  "summary": "לחם קישוא עשיר בשוקולד, מוכן משיבולת שועל ללא מוצרי חלב.",
   "category": "bread_pastry",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "זוקיני",
-   "שיבולת שועל",
-   "שוקולד"
+  "kosher": "parve",
+  "tags": [
+   "vegetarian"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "key_ingredients": [
+   "שיבולת שועל",
+   "קישוא",
+   "שוקולד צ'יפס",
+   "סירופ מייפל"
+  ],
+  "ingredients": [
+   "2 cups rolled oats",
+   "⅓ cup cocoa powder",
+   "1 tsp baking soda",
+   "1/2 tsp sea salt",
+   "2 large eggs",
+   "2 cups grated zucchini (about 2 medium-sized zucchini)",
+   "½ cup avocado oil",
+   "½ cup pure maple syrup",
+   "2 tsp pure vanilla extract (optional)",
+   "1 tsp lemon juice or vinegar",
+   "1 cup chocolate chips"
+  ],
+  "steps": [
+   "Preheat the oven to 350 degrees Fahrenheit and line a 9” x 5” loaf pan with parchment paper.",
+   "Transfer the whole oats to a high-powered blender and blend on high speed for 30 seconds, or until a flour forms.",
+   "Add the cocoa powder, baking soda and sea salt (the rest of the dry ingredients) to the blender and blend until combined.",
+   "Grate the zucchini using a box grater or the grater attachment on your food processor.",
+   "Whisk the eggs in a large mixing bowl, then mix in the avocado oil, pure maple syrup, vanilla extract, and lemon juice. Stir in the shredded zucchini until all of the wet ingredients are well-combined.",
+   "Transfer the dry ingredients to the bowl with the wet ingredients and mix well until combined.",
+   "Stir in the chocolate chips.",
+   "Pour the chocolate zucchini bread batter into the prepared loaf pan and sprinkle with extra chocolate chips if desired.",
+   "Cover the loaf pan with aluminum foil and leave the foil tinted so the bread has room to grow.",
+   "Bake on the center rack of the preheated oven for 55 minutes. Remove the foil and bake for another 10 to 15 minutes, or until the bread tests clean.",
+   "Quick breads are fully cooked once they have reached an internal temperature of 190 degrees Fahrenheit. To make sure the bread is baked through, you can insert a digital thermometer into the thickest part of the bread and wait until the numbers stop moving to get an accurate read. This is the best way to ensure your loaf of his chocolate zucchini bread turns out perfectly, as baking time can vary depending on elevation and the temperature of the batter going into the oven.",
+   "Remove the bread from the oven and let the loaf cool to room temperature before slicing and serving. It will be tempting to slice the bread while it is still warm, but do note that the slices will crumble easily if the bread is still warm when you slice it."
+  ],
+  "total_time": 80,
+  "yields": "1 loaf",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "c356558adc",
   "date": "2023-08-17",
   "url": "https://www.foodisgood.co.il/general/oatmeal-banana-pancakes/",
-  "site": null,
+  "site": "foodisgood.co.il",
   "kind": "web",
-  "image": null,
+  "image": "https://www.foodisgood.co.il/wp-content/uploads/2020/12/oatmeal-banana-pancakes.jpg",
   "notes": [],
-  "title": "Oatmeal Banana Pancakes",
-  "summary": "פנקייקים בריאים מבננה ושיבולת שועל, לארוחת בוקר.",
+  "title": "פנקייק בריא מקמח כוסמין",
+  "summary": "פנקייק בריא וקל להכנה, המוכן מקמח כוסמין.",
   "category": "breakfast",
   "kosher": "unknown",
-  "tags": [],
+  "tags": [
+   "healthy"
+  ],
   "key_ingredients": [
-   "בננה",
-   "שיבולת שועל",
-   "ביצים"
+   "קמח כוסמין"
   ],
   "ingredients": [],
   "steps": [],
   "total_time": null,
   "yields": null,
   "complete": false,
-  "extracted": false
+  "extracted": true
  },
  {
   "id": "c32ae054aa",
   "date": "2023-08-11",
   "url": "https://www.hashulchan.co.il/%D7%9E%D7%AA%D7%9B%D7%95%D7%A0%D7%99%D7%9D/%D7%A9%D7%9B%D7%91%D7%95%D7%AA-%D7%9E%D7%95%D7%A1-%D7%9E%D7%A1%D7%A7%D7%A8%D7%A4%D7%95%D7%A0%D7%94-%D7%95%D7%A7%D7%90%D7%A8%D7%93-%D7%9C%D7%99%D7%9E%D7%95%D7%9F/",
-  "site": null,
+  "site": "hashulchan.co.il",
   "kind": "web",
-  "image": null,
+  "image": "https://medias.hashulchan.co.il/www/uploads/2017/05/lemon_830-1140x641.jpg",
   "notes": [],
   "title": "שכבות מוס מסקרפונה וקארד לימון",
-  "summary": "קינוח בשכבות של מוס מסקרפונה עם קארד לימון.",
+  "summary": "קינוח שכבות קרמי הבנוי משכבות מוס מסקרפונה וקארד לימון אנגלי מסורתי.",
   "category": "dessert",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "מסקרפונה",
-   "לימון",
-   "שמנת"
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian"
   ],
-  "ingredients": [],
-  "steps": [],
+  "key_ingredients": [
+   "לימון",
+   "ביצים",
+   "מסקרפונה",
+   "שמנת מתוקה",
+   "חמאה"
+  ],
+  "ingredients": [
+   "2 ביצים (+ 2 חלמונים)",
+   "120 מ\"ל (1/2 כוס) מיץ לימון (סחוט טרי)",
+   "100 גרם (1/2 כוס) סוכר",
+   "100 גרם חמאה",
+   "1 מיכל (250 גרם) גבינת מסקרפונה",
+   "1 מיכל (250 מ\"ל) שמנת מתוקה",
+   "קליפת לימון (מגוררת מלימון אחד)",
+   "1 כף מיץ לימון (סחוט טרי)",
+   "1 כפית תמצית וניל"
+  ],
+  "steps": [
+   "טורפים קלות ביצים וחלמונים בקערה. מכינים קערה נוספת ועליה מסננת דקה.",
+   "מחממים יחד מיץ לימון, סוכר וחמאה בסיר על להבה בינונית עד שהחמאה נמסה. מסירים מהכיריים ויוצקים את תכולת הסיר בזרם דק לתערובת הביצים תוך טריפה מתמדת. מעבירים את תכולת הקערה לסיר ומבשלים כ-3-5 דקות תוך כדי טריפה מתמדת עד לקבלת קרם סמיך, שמזכיר במרקמו פודינג. נזהרים שלא להביא את התערובת לרתיחה.",
+   "מסירים מהכיריים ומעבירים דרך המסננת לקערה נקייה. מכסים בניילון נצמד ומצננים לטמפ' החדר. מעבירים למקרר עד ההרכבה.",
+   "מערבבים את חומרי המוס לבלילה אחידה בקערת מיקסר בעזרת מרית. מחברים את המקצף ומקציפים במהירות גבוהה 3-5 דקות לקרם יציב.",
+   "מעבירים את המוס והקארד לשקיות זילוף נפרדות ומזלפים לכוסות הגשה לפחות 4 שכבות מוס וקארד לסירוגין, ביחס של 2:1 לטובת המסקרפונה.",
+   "מכסים ושומרים בקירור עד ההגשה. אפשר לשמור במקרר עד 4 ימים."
+  ],
   "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "yields": "8 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "0c77af2183",
@@ -6746,51 +7449,98 @@
   "id": "2bbb01486b",
   "date": "2023-07-13",
   "url": "https://www.hashulchan.co.il/%D7%9E%D7%AA%D7%9B%D7%95%D7%A0%D7%99%D7%9D/%D7%9E%D7%90%D7%A4%D7%99%D7%A0%D7%A1-%D7%A7%D7%95%D7%95%D7%90%D7%A7%D7%A8-%D7%90%D7%95%D7%9B%D7%9E%D7%A0%D7%99%D7%95%D7%AA-%D7%95%D7%9C%D7%99%D7%9E%D7%95%D7%9F/",
-  "site": null,
+  "site": "hashulchan.co.il",
   "kind": "web",
-  "image": null,
+  "image": "https://medias.hashulchan.co.il/www/uploads/2016/01/Lemon-Blueberry_Oatmeal_Muffin_2-1140x641-1584884395.jpg",
   "notes": [],
-  "title": "מאפינס קוואקר אוכמניות ולימון",
-  "summary": "מאפינס משיבולת שועל עם אוכמניות וטעם לימון, לארוחת בוקר או לנשנוש.",
-  "category": "bread_pastry",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "שיבולת שועל",
-   "אוכמניות",
-   "לימון"
+  "title": "מאפינס קוואקר, אוכמניות ולימון",
+  "summary": "מאפינס מתוקים וחמצמצים עם אוכמניות, לימון וקוואקר, שמתאימים לילדים ולמבוגרים.",
+  "category": "cake",
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian",
+   "kid_friendly"
   ],
-  "ingredients": [],
-  "steps": [],
+  "key_ingredients": [
+   "קוואקר",
+   "אוכמניות",
+   "לימון",
+   "חלב"
+  ],
+  "ingredients": [
+   "½1 כוסות קוואקר",
+   "1/2 כוס סוכר",
+   "1 כוס קמח",
+   "1 כף אבקת אפייה",
+   "1/4 כפית מלח (אופציונלי)",
+   "1 כוס חלב",
+   "1 ביצה",
+   "2 כפות שמן קנולה",
+   "1 כפית קליפת לימון מגוררת",
+   "1 כפית תמצית וניל",
+   "1 כוס אוכמניות (טריות או קפואות (אין צורך להפשיר))",
+   "2 כפות סוכר חום",
+   "1/4 כוס קוואקר"
+  ],
+  "steps": [
+   "מחממים תנור לחום של 200 מעלות, משמנים תבנית מאפינס עם 12 שקעים.",
+   "בקערה גדולה מערבבים ½1 כוסות קוואקר עם סוכר, סוכר חום, קמח, מלח ואבקת אפייה.",
+   "בקערה קטנה מערבבים חלב, ביצה, שמן, קליפת לימון מגורדת ותמצית וניל.",
+   "מאחדים את שתי התערובות ומערבבים היטב לתערובת אחידה.",
+   "מוסיפים אוכמניות ומערבבים היטב. ממלאים את תבנית המאפינס כמעט עד הסוף.",
+   "מערבבים 1/4 כוס קוואקר עם סוכר חום. מפזרים מעל לכל מאפין.",
+   "מעבירים לתנור ואופים 22-18 דקות, עד שהמאפינס הופכים זהובים.",
+   "מוציאים, ממתינים כחמש דקות לייבוש, מוציאים את המאפינס מהתבנית ומגישים חם."
+  ],
   "total_time": null,
   "yields": null,
-  "complete": false,
-  "extracted": false
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "1ba0f399a8",
   "date": "2023-07-11",
   "url": "https://www.hashulchan.co.il/%D7%9E%D7%AA%D7%9B%D7%95%D7%A0%D7%99%D7%9D/%D7%A7%D7%A6%D7%99%D7%A6%D7%95%D7%AA-%D7%9B%D7%A8%D7%95%D7%91%D7%99%D7%AA-%D7%95%D7%90%D7%A4%D7%95%D7%A0%D7%94-%D7%91%D7%A7%D7%90%D7%A8%D7%99/",
-  "site": null,
+  "site": "hashulchan.co.il",
   "kind": "web",
-  "image": null,
+  "image": "https://medias.hashulchan.co.il/www/uploads/2015/12/650_500-513-1140x641.jpg",
   "notes": [],
   "title": "קציצות כרובית ואפונה בקארי",
-  "summary": "קציצות צמחיות של כרובית ואפונה בטעם קארי, מאתר השולחן.",
+  "summary": "קציצות צמחוניות מכרובית, תפוחי אדמה ואפונה עם תבליני קארי וכמון.",
   "category": "main",
-  "kosher": "unknown",
-  "tags": [],
+  "kosher": "parve",
+  "tags": [
+   "vegetarian"
+  ],
   "key_ingredients": [
    "כרובית",
+   "תפוחי אדמה",
    "אפונה",
-   "קארי"
+   "ביצים"
   ],
-  "ingredients": [],
-  "steps": [],
+  "ingredients": [
+   "300 גרם כרובית (מפורקת לפרחים ללא הבסיס)",
+   "250 גרם תפוחי אדמה (מבושלים ומעוכים לפירה (3 בינוניים) )",
+   "1/2 כוס אפונה ירוקה (קפואה, שטופה ומסוננת)",
+   "1 כפית ג’ינג’ר (טרי מגורר דק)",
+   "1 כפית אבקת קארי",
+   "1/2 כפית זרעי כמון (שלמים)",
+   "2 שיני שום (כתושות)",
+   "2 ביצים (בינוניות (מס' 2))",
+   "1/2 כוס פירורי לחם",
+   "שמן קוקוס (או שמן אורז/גהי)"
+  ],
+  "steps": [
+   "מאדים את פרחי הכרובית בסיר עם מעט מים רותחים 3-2 דקות, אך דואגים שיישארו פריכים. מסננים היטב ומצננים מעט.",
+   "מעבירים למעבד מזון וטוחנים ב-6-5 פולסים לקבלת פירורים.",
+   "מעבירים את פירורי הכרובית לקערה ומוסיפים פירה תפוחי אדמה, אפונה, תבלינים, שום, ביצים ופירורי לחם. מערבבים היטב. אם התערובת נוזלית מדי, מוסיפים עוד פירורי לחם. מעבירים למקרר לחצי שעה להתייצבות.",
+   "מחממים מחבת רחבה על להבה בינונית ומשמנים מעט. יוצרים קציצות בגודל כדור פינג-פונג פחוס ומטגנים 3-2 דקות מכל צד או עד שמזהיב.",
+   "מניחים על נייר סופג ומגישים חם או בטמפ' החדר."
+  ],
   "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "yields": "20 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "b54eaa639c",
@@ -6817,76 +7567,142 @@
   "id": "b9cf9b8412",
   "date": "2023-07-03",
   "url": "https://www.hashulchan.co.il/%D7%9E%D7%AA%D7%9B%D7%95%D7%A0%D7%99%D7%9D/%D7%A4%D7%A0%D7%A7%D7%99%D7%99%D7%A7-%D7%A7%D7%95%D7%95%D7%90%D7%A7%D7%A8-%D7%95%D7%A7%D7%99%D7%A0%D7%9E%D7%95%D7%9F/",
-  "site": null,
+  "site": "hashulchan.co.il",
   "kind": "web",
-  "image": null,
+  "image": "https://medias.hashulchan.co.il/www/uploads/2015/12/%D7%A4%D7%A0%D7%A7%D7%99%D7%99%D7%A7-%D7%A7%D7%95%D7%95%D7%90%D7%A7%D7%A8-%D7%95%D7%A7%D7%99%D7%A0%D7%9E%D7%95%D7%9F.%D7%A7%D7%A8%D7%93%D7%99%D7%98-%D7%A6%D7%99%D7%9C%D7%95%D7%9D-%D7%93%D7%9F-%D7%9C%D7%91-%D7%A1%D7%98%D7%99%D7%99%D7%9C%D7%99%D7%A0%D7%92-%D7%93%D7%9C%D7%99%D7%AA-%D7%A8%D7%95%D7%A1%D7%95-16-1140x641-1584641719.jpg",
   "notes": [],
   "title": "פנקייק קוואקר וקינמון",
-  "summary": "פנקייקים משיבולת שועל קוואקר עם קינמון, לארוחת בוקר.",
+  "summary": "פנקייק בוקר קל מקוואקר וקינמון, מוגש עם סירופ מייפל ופירות.",
   "category": "breakfast",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "שיבולת שועל קוואקר",
-   "קינמון"
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian"
   ],
-  "ingredients": [],
-  "steps": [],
+  "key_ingredients": [
+   "קוואקר",
+   "קמח",
+   "חלב",
+   "ביצה"
+  ],
+  "ingredients": [
+   "תרסיס שמן (לטיגון)",
+   "100 גרם (1 כוס) קוואקר",
+   "100 גרם (3/4 כוס) קמח",
+   "50 גרם (1/4 כוס) סוכר",
+   "1/2 שקית (5 גרם) אבקת אפייה",
+   "1/4 כפית קינמון",
+   "1 ביצים (ביצה)",
+   "180 מ”ל (3/4 כוס) חלב",
+   "2 כפות שמן קנולה",
+   "סירופ מייפל ( אמיתי (או דבש))",
+   "פירות חתוכים פטל (אוכמניות, ענבים, מנגו וכל פרי שמתחשק )"
+  ],
+  "steps": [
+   "מערבבים קוואקר, קמח, סוכר, אבקת אפייה וקינמון במעבד מזון. מוסיפים ביצה, חלב ושמן קנולה ומערבלים קלות רק עד לקבלת תערובת אחידה (עיבוד יתר יגרום לפנקייק להיות צמיגי).",
+   "מחממים מחבת טפלון או מחבת פנקייק על להבה נמוכה-בינונית. משמנים במעט תרסיס שמן ויוצקים בעזרת מצקת כ-1/4 כוס מן התערובת. כשמופיעות בועות על גבי הפנקייק, הופכים ומטגנים כדקה נוספת. ממשיכים את הטיגון עם שאר הבלילה.",
+   "מגישים חם עם סירופ מייפל או דבש ופירות לפי הטעם."
+  ],
   "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "yields": "10 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "90a45ad2df",
   "date": "2023-06-26",
   "url": "https://thenaturalnurturer.com/one-bowl-healthy-oatmeal-carrot-muffins/",
-  "site": null,
+  "site": "thenaturalnurturer.com",
   "kind": "web",
-  "image": null,
+  "image": "https://thenaturalnurturer.com/wp-content/uploads/2023/03/OatmealCarrotMuffins-121.jpg",
   "notes": [
    "מאפינס גזר"
   ],
   "title": "One-Bowl Healthy Oatmeal Carrot Muffins",
-  "summary": "מאפינס גזר בריאים עם שיבולת שועל, שמכינים בקערה אחת.",
-  "category": "cake",
-  "kosher": "unknown",
+  "summary": "מאפינס גזר בקערה אחת מקמח מלא ושיבולת שועל, עם מחית תפוחים ופחות סוכר.",
+  "category": "breakfast",
+  "kosher": "parve",
   "tags": [
+   "vegetarian",
+   "quick",
    "healthy"
   ],
   "key_ingredients": [
+   "גזר",
+   "קמח מלא",
    "שיבולת שועל",
-   "גזר"
+   "מחית תפוחים"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "1 cup peeled and grated carrots",
+   "1 cup unsweetened applesauce",
+   "2 large eggs (can sub 2 flax eggs)",
+   "¼ cup avocado oil (or neutral tasting oil)",
+   "2 teaspoons vanilla",
+   "⅓ cup packed light brown sugar",
+   "1 teaspoon baking powder",
+   "½ teaspoon baking soda",
+   "½ teaspoon salt",
+   "1 teaspoon cinnamon",
+   "½ teaspoon ground nutmeg",
+   "1¼ cups whole wheat flour",
+   "¾ cup rolled oats",
+   "⅓ cup chopped walnuts (plus extra for topping, optional)"
+  ],
+  "steps": [
+   "Preheat the oven to 375℉. Line a standard muffin tin with paper liners or grease with oil.",
+   "Add grated carrots to a large bowl, along with applesauce, eggs, oil, vanilla and brown sugar. Whisk together well.",
+   "Add baking powder, baking soda, salt, cinnamon, and nutmeg to the bowl with the carrot mixture. Whisk together again to incorporate everything.",
+   "Add the flour and rolled oats to the bowl. Stir until just combined. Do not over mix, as this can result in dense muffins.",
+   "Finally, add in the walnuts (if using). Fold them into the batter.",
+   "Spoon the batter into the 12 prepared muffin cups, filling about ¾ of the way. Top with additional walnuts, if desired.",
+   "Bake until the tops of the muffins are golden brown and a toothpick inserted into the center comes out clean, 20-22 minutes. If you have a kitchen thermometer, cook until the muffins have an internal temperature of 200℉. This will ensure they are cooked through, but not overcooked.",
+   "Allow them to cool in pan for 15 minutes before enjoying. Once cooled completely, store in an air-tight container in the fridge for 4-5 days or in your freezer for up to a month."
+  ],
+  "total_time": 35,
+  "yields": "12 muffins",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "b4301ed4fd",
   "date": "2023-06-25",
   "url": "https://www.yummytoddlerfood.com/easy-yogurt-bars/",
-  "site": null,
+  "site": "yummytoddlerfood.com",
   "kind": "web",
-  "image": null,
+  "image": "https://www.yummytoddlerfood.com/wp-content/uploads/2023/04/Yogurt-Bars-6-horiz.jpg",
   "notes": [],
   "title": "Easy Yogurt Bars",
-  "summary": "חטיפי יוגורט קלים ופשוטים להכנה, מתאימים במיוחד לילדים.",
+  "summary": "קוביות יוגורט קפוא עם בננה וגרנולה, מתאימות לחום ולילדים.",
   "category": "snack",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "יוגורט"
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian",
+   "kid_friendly"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "key_ingredients": [
+   "יוגורט יווני",
+   "בננה",
+   "גרנולה",
+   "סירופ מייפל"
+  ],
+  "ingredients": [
+   "1 cup sliced ripe banana (from about 1 large banana; or other desired fruit such as frozen wild blueberries or mango)",
+   "1½ cups Greek-style plain yogurt (whole-milk yogurt preferred)",
+   "2 tablespoons maple syrup ( (or honey, optional to taste))",
+   "1 cup crushed granola (without any large nuts; press lightly between your fingers to break up large clumps)",
+   "berries or sprinkles (for topping, optional)"
+  ],
+  "steps": [
+   "Add the banana, yogurt, and maple syrup to a blender. Blend smooth.",
+   "Line an 8x8-inch baking pan with parchment paper. (This will make it easy to lift the bars out of the pan and slice.)",
+   "Sprinkle granola on the bottom of the pan. Pour the blended yogurt mixture overtop. Smooth and add optional toppings if using.",
+   "Freeze for 4-6 hours",
+   "To serve, remove from the freezer and lift the bars out of the pan using parchment paper. Run a knife under very hot water and slice into bars. Serve immediately."
+  ],
+  "total_time": 250,
+  "yields": "12 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "185cc563c8",
@@ -6988,24 +7804,39 @@
   "id": "789585a603",
   "date": "2023-06-22",
   "url": "https://www.yummytoddlerfood.com/3-ingredient-banana-pudding/",
-  "site": null,
+  "site": "yummytoddlerfood.com",
   "kind": "web",
-  "image": null,
+  "image": "https://www.yummytoddlerfood.com/wp-content/uploads/2023/04/Banana-Pudding-8-horiz.jpg",
   "notes": [],
-  "title": "Banana Pudding (3 Ingredients)",
-  "summary": "פודינג בננה פשוט שמכינים משלושה מרכיבים בלבד.",
+  "title": "3 Ingredient Banana Pudding",
+  "summary": "פודינג בננה קרמי מוכן מ-3 מרכיבים בלבד, עם יוגורט יווני.",
   "category": "dessert",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [
-   "בננה"
+  "kosher": "dairy",
+  "tags": [
+   "vegetarian",
+   "quick"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "key_ingredients": [
+   "בננה",
+   "יוגורט יווני",
+   "פודינג וניל"
+  ],
+  "ingredients": [
+   "3 cups sliced ripe banana (from about 3-4 large bananas)",
+   "1 cup Greek yogurt (or thawed Cool Whip or whipped cream)",
+   "¼ cup vanilla pudding mix (measure from a 3.4-ounce package OR 1 cup freeze-dried bananas)",
+   "Vanilla wafers, sliced banana, whipped cream (optional for serving)"
+  ],
+  "steps": [
+   "Add the bananas to a blender. Blend very smooth.",
+   "(If using the freeze-dried banana option, add them to the blender and blend smooth.)",
+   "Add to a bowl or container with the yogurt and the pudding mix. Stir well to combine.",
+   "Refrigerate for at least 30 minutes to chill and serve with optional toppings."
+  ],
+  "total_time": 35,
+  "yields": "4 servings",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "0df205a876",
@@ -7118,26 +7949,43 @@
   "id": "e696582f76",
   "date": "2023-05-21",
   "url": "https://www.tasteofhome.com/recipes/healthy-peanut-butter-cookies/",
-  "site": null,
+  "site": "tasteofhome.com",
   "kind": "web",
-  "image": null,
+  "image": "https://www.tasteofhome.com/wp-content/uploads/2024/12/EXPS_TOHD24_247269_JenaCarlin_5.jpg",
   "notes": [],
   "title": "Healthy Peanut Butter Cookies",
-  "summary": "עוגיות חמאת בוטנים בגרסה בריאה, לפי קישור מאתר Taste of Home.",
+  "summary": "עוגיות חמאת בוטנים פשוטות מ-4 מרכיבים בלבד, מתוקות בסירופ מייפל.",
   "category": "cookies",
-  "kosher": "unknown",
+  "kosher": "parve",
   "tags": [
+   "vegetarian",
+   "quick",
+   "kid_friendly",
+   "sugar_free",
    "healthy"
   ],
   "key_ingredients": [
-   "חמאת בוטנים"
+   "חמאת בוטנים",
+   "סירופ מייפל",
+   "ביצה",
+   "סובין שיבולת שועל"
   ],
-  "ingredients": [],
-  "steps": [],
-  "total_time": null,
-  "yields": null,
-  "complete": false,
-  "extracted": false
+  "ingredients": [
+   "1 large egg, room temperature, beaten",
+   "1 cup creamy peanut butter",
+   "1/4 cup oat bran",
+   "1/4 cup maple syrup"
+  ],
+  "steps": [
+   "Mix the ingredients",
+   "Preheat the oven to 350°F. Mix the egg, creamy peanut butter, oat bran and maple syrup together in a large bowl.",
+   "Form and bake the cookies",
+   "Scoop out level tablespoons of dough and shape them into balls. Place them on ungreased baking sheets and flatten each with a fork to get those classic lines. Bake the cookies for 15 minutes. Once done, remove the cookies from the baking sheets and let the cookies cool on a wire rack."
+  ],
+  "total_time": 30,
+  "yields": "2 dozen",
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "4058c78afc",
@@ -7536,22 +8384,50 @@
   "id": "c0fdde31dd",
   "date": "2023-03-21",
   "url": "https://www.foodisgood.co.il/recipe/baked-lentil-fritters/",
-  "site": null,
+  "site": "foodisgood.co.il",
   "kind": "web",
-  "image": null,
+  "image": "https://www.foodisgood.co.il/wp-content/uploads/2015/05/Lentils-and-sweet-potatoes-640x484.jpg",
   "notes": [],
-  "title": "קציצות עדשים אפויות",
-  "summary": "קציצות עדשים שנאפות בתנור במקום טיגון.",
+  "title": "לביבות עדשים כתומות ובטטה",
+  "summary": "לביבות צמחוניות ואפויות מעדשים כתומות ובטטה, עם שיבולת שועל ותבלינים.",
   "category": "main",
-  "kosher": "unknown",
-  "tags": [],
-  "key_ingredients": [],
-  "ingredients": [],
-  "steps": [],
+  "kosher": "parve",
+  "tags": [
+   "vegetarian",
+   "sugar_free",
+   "healthy"
+  ],
+  "key_ingredients": [
+   "עדשים כתומות",
+   "בטטה",
+   "ביצה",
+   "שיבולת שועל"
+  ],
+  "ingredients": [
+   "1 כוס עדשים כתומות שטופות",
+   "1 בטטה קטנה חתוכה לקוביות",
+   "מים (לכיסוי)",
+   "תרסיס שמן",
+   "1 בצל קטן קצוץ דק",
+   "1 ביצה",
+   "2 כפות שיבולת שועל",
+   "1 כף פירורי לחם",
+   "1 כף קמח",
+   "תבלינים: מלח, פלפל שחור, מעט בהרט, כף אבקת מרק בצל (או פטריות)"
+  ],
+  "steps": [
+   "שטפו את העדשים והניחו בסיר עם קוביות הבטטה. כסו במים והביאו לרתיחה.",
+   "בשלו עד לריכוך וסננו מנוזלים.",
+   "מעכו קלות בעזרת מזלג (לא למחית חלקה) והניחו לצנון.",
+   "טגנו את הבצל הקצוץ בתרסיס שמן עד להזהבה והוסיפו למחית.",
+   "הוסיפו ביצה, שיבולת שועל, קמח ותבלינים וערבבו היטב.",
+   "משמנים תבנית בתרסיס שמן, ויוצרים בידיים לביבות קטנות.",
+   "אופים בתנור על 200 מעלות כ-15 דקות מכל צד, עד להזהבה יפה."
+  ],
   "total_time": null,
   "yields": null,
-  "complete": false,
-  "extracted": false
+  "complete": true,
+  "extracted": true
  },
  {
   "id": "d14f851e0d",
